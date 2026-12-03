@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="sr-ME">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Standard bez poskupljenja - cijene i inflacija u Crnoj Gori 2026/2027</title>
+<meta name="description" content="Inflacija u Crnoj Gori u oktobru 2026: 5,9%, projekcije za 2027. od 7,6 do 9%. Šta je u Evropi obuzdalo cijene i 15 predloga za Crnu Goru. Podaci, grafici i izvori.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Schule">
+<meta property="og:locale" content="sr_ME">
+<meta property="og:title" content="Standard bez poskupljenja: cijene i inflacija u Crnoj Gori 2026/2027">
+<meta property="og:description" content="Inflacija u oktobru 2026: 5,9%. Projekcije za 2027: od 7,6 do 9%. Podaci, izvori i 15 predloga za Crnu Goru.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#630D3D">
+<link rel="canonical" href="https://radovansusic.github.io/standard-bez-poskupljenja/">
+<meta property="og:url" content="https://radovansusic.github.io/standard-bez-poskupljenja/">
+<meta property="og:image" content="https://radovansusic.github.io/standard-bez-poskupljenja/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://radovansusic.github.io/standard-bez-poskupljenja/og.png">
+<meta name="author" content="Schule, Podgorica">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Standard bez poskupljenja: cijene i inflacija u Crnoj Gori 2026/2027","description":"Inflacija u Crnoj Gori po grupama (oktobar 2026), projekcije za 2027, nivoi cijena prema EU, mjere protiv rasta cijena po zemljama i 15 predloga za Crnu Goru. Svaka brojka ima izvor.","url":"https://radovansusic.github.io/standard-bez-poskupljenja/","inLanguage":"sr","license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"Schule","url":"https://schule.co.me/"},"dateModified":"2026-12-03","spatialCoverage":"Crna Gora","temporalCoverage":"2025/2027","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://github.com/radovansusic/standard-bez-poskupljenja/tree/main/data"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: graphics desk, a public report anyone can check
+   IDEA a fiscal receipt: every price line printed, every line with its source
+   PICTURE the receipt of Montenegro's prices against the EU, line by line, bars to scale
+   COLOUR white paper, near-black ink, bordo #630D3D for what matters, warm grey for the rest
+   TYPE Caladea for titles and figures, Carlito for text
+   LAYOUT laptop: title and key figures left, receipt right; phone: title, receipt, figures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140c10);--paper:light-dark(#faf7f5,#1f1418);--ink:light-dark(#1a1416,#f3ecee);--mute:light-dark(#6b6064,#b4a8ac);--line:light-dark(#e6dfe1,#3a2c31);--bordo:light-dark(#630D3D,#e0789f);--grey:light-dark(#b9b4b7,#5d5155);--good:light-dark(#2f6b4f,#7fc9a3)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Carlito,Calibri,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Caladea,Cambria,Georgia,serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:12px}
+h3{font-size:21px;margin-bottom:6px}
+p{max-width:68ch;margin:0 0 12px}
+a{color:var(--bordo)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--paper)}
+.ink{background:#630D3D;color:#fff}
+.ink a{color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);white-space:nowrap;font-size:15px}
+nav a{color:var(--ink);text-decoration:none;flex:none}
+nav a:hover{color:var(--bordo)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lead{font-size:19px;color:var(--mute);margin-top:14px}
+.eyebrow{font:700 14px/1.2 Carlito,Calibri,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--bordo);margin:0 0 14px;max-width:none}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px;margin-top:26px}
+.kpi{border-top:3px solid var(--ink);padding-top:8px}
+.kpi.hot{border-color:var(--bordo)}
+.kpi .big{font-size:clamp(32px,4vw,44px);white-space:nowrap}
+.kpi.hot .big{color:var(--bordo)}
+.kpi small{display:block;color:var(--mute);font-size:14px;line-height:1.35;margin-top:4px}
+.receipt{background:var(--paper);border:1px solid var(--line);padding:22px 22px 26px;font-size:15px;box-shadow:0 1px 0 var(--line);position:relative}
+.receipt{border-bottom:0}
+.receipt:after{content:"";position:absolute;left:0;right:0;top:100%;height:9px;background:linear-gradient(135deg,var(--paper) 25%,transparent 25%) -9px 0/18px 18px,linear-gradient(225deg,var(--paper) 25%,transparent 25%) -9px 0/18px 18px;filter:drop-shadow(0 1px 0 var(--line))}
+.rhead{text-align:center;font-family:Caladea,serif;font-size:18px;border-bottom:1px dashed var(--mute);padding-bottom:10px;margin-bottom:10px}
+.rhead small{display:block;font-family:Carlito,sans-serif;font-size:13px;color:var(--mute)}
+.rrow{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3em;gap:10px;align-items:center;padding:3px 0}
+.rrow .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rrow .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.track{position:relative;height:12px;background:color-mix(in srgb,var(--grey) 35%,transparent)}
+.fill{position:absolute;inset:0 auto 0 0;background:var(--grey)}
+.fill.hot{background:var(--bordo)}
+.eu{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.rfoot{border-top:1px dashed var(--mute);margin-top:10px;padding-top:8px;font-size:13px;color:var(--mute)}
+.r26 .rrow{grid-template-columns:8.6em minmax(0,1fr) 3.4em}
+.rtotal{border-top:1px dashed var(--mute);margin-top:8px;padding-top:9px!important;font-weight:700}
+.rtotal .v{font-family:Caladea,serif;font-size:24px;color:var(--bordo)}
+.r26 .rfoot{border-top:0;margin-top:2px}
+#kolac{border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
+.fig{position:relative;min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:14px Carlito,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.alt svg text{stroke:var(--paper)}
+.src{font-size:13px;color:var(--mute);margin-top:8px}
+.bars{display:grid;gap:10px;margin-top:8px}
+.bar{display:grid;grid-template-columns:12em minmax(0,1fr) 4.5em;gap:12px;align-items:center}
+.bar .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .note{grid-column:2/4;font-size:13px;color:var(--mute);margin-top:-6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px;margin-top:14px}
+.card{background:var(--bg);border:1px solid var(--line);padding:18px}
+.alt .card{background:var(--bg)}
+.card .big{font-size:40px;color:var(--bordo)}
+.card.warn .big{color:var(--mute)}
+.card p{font-size:16px}
+.steps{counter-reset:s;display:grid;gap:12px;margin-top:10px;padding:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:12px;align-items:start}
+.steps li:before{content:counter(s);font-family:Caladea,serif;font-size:26px;line-height:1;color:var(--bordo)}
+.ink .steps li:before{color:#fff}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--bordo);font-weight:700;min-height:44px;display:flex;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid currentColor;color:inherit;text-decoration:none;font-weight:700;margin:6px 10px 0 0}
+.btn:focus-visible,summary:focus-visible,nav a:focus-visible{outline:3px solid var(--bordo);outline-offset:2px}
+footer{font-size:14px;color:var(--mute)}
+footer.foot{color:#e9e1e4;font-size:15px;line-height:1.6}
+.footgrid{display:flex;flex-wrap:wrap;gap:18px 44px;align-items:center;justify-content:space-between}
+.flogo svg{display:block;width:230px;height:auto}
+.phead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 9px;border:1.5px solid var(--bordo);white-space:nowrap}
+.t1{background:var(--bordo);color:var(--bg)}
+.t2{color:var(--bordo)}
+.t3{color:var(--mute);border-color:var(--grey);border-style:dashed}
+.mapbox .fig{min-height:360px;background:var(--bg);border:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 16px}
+.chip{min-height:44px;padding:0 16px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 15px Carlito,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible{outline:3px solid var(--bordo);outline-offset:2px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19em),1fr));gap:16px}
+.pc{background:var(--bg);border:1px solid var(--line);padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px}
+.pc .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pc .n{font-family:Caladea,serif;font-size:44px;line-height:1;color:var(--bordo)}
+.pc .area{font-size:13px;color:var(--mute)}
+.pc h3{margin:0}
+.pc p{font-size:15.5px;margin:0}
+.pc .why{font-size:14.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:8px}
+.meters{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:13px;align-items:center}
+.seg{display:flex;gap:3px}
+.seg i{flex:1;height:8px;background:color-mix(in srgb,var(--grey) 40%,transparent)}
+.seg i.on{background:var(--bordo)}
+.pc[hidden]{display:none}
+.nope{margin-top:34px}
+.tl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:18px;border-top:4px solid var(--bordo)}
+.tl>div{padding:14px 16px 4px 0;position:relative}
+.tl>div:before{content:"";position:absolute;top:-12px;left:0;width:18px;height:18px;border-radius:50%;background:var(--bordo);border:3px solid var(--bg)}
+.tl .when{font-family:Caladea,serif;font-size:26px;margin:8px 0 6px}
+.tl ul{margin:0;padding-left:18px;font-size:15.5px}
+@media(max-width:900px){.phead{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:22px}}
+@media(max-width:600px){.tl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.rrow{grid-template-columns:7.2em minmax(0,1fr) 2.6em}.r26 .rrow{grid-template-columns:7.4em minmax(0,1fr) 3.2em}.bar{grid-template-columns:8.5em minmax(0,1fr) 3.8em}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mute)}}
+.chain{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(3.4em,.55fr) minmax(0,1fr) minmax(3.4em,.55fr) minmax(0,1fr) minmax(3.4em,.55fr) minmax(0,1fr) minmax(3.4em,.55fr) minmax(0,1.25fr);align-items:stretch;margin:30px 0 34px}
+.node{border:1.5px solid var(--ink);background:var(--bg);padding:14px 10px;text-align:center;font-weight:700;line-height:1.2;display:flex;flex-direction:column;justify-content:center;gap:3px}
+.node small{font-weight:400;font-size:13px;color:var(--mute)}
+.node.end{background:var(--ink);color:var(--bg)}
+.node.end small{color:var(--bg);opacity:.8}
+.link{position:relative;display:flex;justify-content:center;align-items:center;gap:4px;min-height:34px}
+.link:before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:var(--ink)}
+.link b{position:relative;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--bordo);color:var(--bg);font:700 14px/1 Carlito,sans-serif}
+.note2{border-left:4px solid var(--bordo);padding:4px 0 4px 18px;margin-top:30px}
+.note2 p{max-width:76ch}
+@media(max-width:760px){.chain{grid-template-columns:minmax(0,1fr)}.link:before{left:50%;right:auto;top:0;bottom:0;width:2px;height:auto;margin:0 0 0 -1px}}
+@media(prefers-reduced-motion:no-preference){.fill{transition:width .9s ease}}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}.tools input,.tools select{min-height:44px;padding:0 12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:400 16px Carlito,sans-serif;border-radius:0;-webkit-appearance:none;appearance:none}.tools select{padding-right:34px;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 18px) 19px,calc(100% - 12px) 19px;background-size:6px 6px;background-repeat:no-repeat;max-width:100%}.tools input{flex:1 1 220px;min-width:0}.tools input:focus,.tools select:focus{outline:2px solid var(--bordo);outline-offset:1px}.tools .cnt{font-size:13px;color:var(--mute);margin-left:auto;font-variant-numeric:tabular-nums}.dl{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;margin:10px 0 0;padding:0;list-style:none}.nema{color:var(--mute);padding:14px 0}</style>
+</head>
+<body>
+<nav aria-label="Sekcije"><div class="wrap">
+<a href="#cijene">Cijene</a><a href="#inflacija">Inflacija</a><a href="#nivo">Prema EU</a><a href="#kolac">Ko uzima kolač</a><a href="#radi">Šta radi</a><a href="#oprez">Šta ne radi</a><a href="#lanac">Lanac uvoza</a><a href="#trziste">Granice tržišta</a><a href="#stan">Stanovanje</a><a href="#predlozi">Predlozi</a><a href="#sto">Redosljed</a><a href="#mjere">Sve mjere</a><a href="#izvori">Izvori</a>
+</div></nav>
+
+<header class="band" id="cijene"><div class="wrap hero">
+<div>
+<p class="eyebrow">Standard bez poskupljenja</p>
+<h1>Plata od 1.000 € vrijedi onoliko koliko je ne pojedu cijene</h1>
+<p class="lead">Cijene su u oktobru 2026. rasle brže nego u eurozoni, a 2027. donosi veće plate i veći pritisak na cijene. Sabrali smo šta su države radile protiv poskupljenja, šta je izmjereno i šta od toga može da radi kod nas. Svaka brojka ima izvor.</p>
+<div class="kpis">
+<div class="kpi hot"><div class="big">5,9%</div><small>inflacija u oktobru 2026, najviše u posljednje tri godine (Monstat)</small></div>
+<div class="kpi hot"><div class="big">+6,6%</div><small>rast cijena od decembra 2025. do oktobra 2026.</small></div>
+<div class="kpi"><div class="big">4,0%</div><small>eurozona u oktobru 2026; u novembru 3,7% (Eurostat)</small></div>
+<div class="kpi hot"><div class="big">7,6-9%</div><small>inflacija 2027: 7,6% po predlogu budžeta, oko 9% po MMF-u uz Euro model</small></div>
+</div>
+<p style="margin-top:22px"><a class="btn" href="https://github.com/radovansusic/standard-bez-poskupljenja" id="repo">Podaci na GitHubu</a><a class="btn" href="#predlozi">Petnaest predloga</a><a class="btn" href="standard-bez-poskupljenja.mp4">Animacija, 45 s</a></p>
+</div>
+<div class="receipt r26" aria-label="Rast cijena u Crnoj Gori za godinu dana, oktobar 2026">
+<div class="rhead">Račun za oktobar 2026<small>koliko je šta poskupjelo za godinu dana, u %</small></div>
+<div id="receipt26"></div>
+<div class="rrow rtotal"><span class="lbl">UKUPNO</span><span></span><span class="v">+5,9</span></div>
+<div class="rfoot">Crna linija je ukupna inflacija od 5,9%. Bordo: grupe koje rastu brže od nje. Gorivo je poskupjelo 37,5%, mobilna telefonija 7,7%.<br>Izvor: Monstat, Indeksi potrošačkih cijena, oktobar 2026, objava 12.11.2026.</div>
+</div>
+</div></header>
+
+<section class="band alt" id="inflacija"><div class="wrap grid2">
+<div>
+<h2>Inflacija 2026. ubrzava, a projekcije za 2027. idu do 9%</h2>
+<p>Godišnja inflacija je u oktobru 2026. dostigla 5,9%, a od decembra su cijene porasle 6,6%. U eurozoni je istog mjeseca bila 4,0%, u novembru 3,7%. U regionu su više imali samo Kosovo* (7,1%) i Bosna i Hercegovina (6,6%); Srbija i Hrvatska su na 4,4%. Najviše je vuklo gorivo: poskupjelo je 37,5% i nosi 2,1 od ukupnih 5,9 procentnih poena. Slijede duvan, meso, povrće i mobilna telefonija.</p>
+<p>Euro model od januara podiže minimalne zarade na 1.000, 1.250 i 1.400 €. Ministarstvo finansija u predlogu budžeta za 2027. računa sa inflacijom od 7,6%. Misija MMF-a procjenjuje oko 9% uz Euro model, naspram 3,7% bez njega. Evropska komisija očekuje da bi rast privrede 2027. uz Euro model mogao preći 6%, ali kratkotrajno i uz veću inflaciju.</p>
+<p>Ako cijene krenu brže od plata, povećanje se istopi. Zato zaštita cijena nije dodatak plati, nego njen drugi dio.</p>
+<p class="src">Izvori: Monstat, CPI oktobar 2026 (objava 12.11.2026); Eurostat, 1.12.2026; Predlog budžeta za 2027 (Dan, 3.12.2026); misija MMF-a, novembar 2026; Evropska komisija, jesenja prognoza, 17.11.2026.</p>
+</div>
+<div><div class="fig" id="inflFig" role="img" aria-label="Godišnja inflacija u Crnoj Gori: 2025 sivo, 2026 bordo, i tri projekcije za 2027"><svg id="infl"></svg></div><p class="src">Godišnja stopa inflacije (CPI), %, Monstat. Siva linija je 2025, bordo 2026. Tačke za 2027. su projekcije prosječne godišnje inflacije.</p>
+<h3 id="region" style="margin-top:26px">Region, oktobar 2026</h3>
+<div class="bars">
+<div class="bar"><span>Kosovo*</span><span class="track"><span class="fill" style="width:100.0%"></span></span><span class="v">7,1%</span></div>
+<div class="bar"><span>Bosna i Hercegovina</span><span class="track"><span class="fill" style="width:93.0%"></span></span><span class="v">6,6%</span></div>
+<div class="bar"><span><b>Crna Gora</b></span><span class="track"><span class="fill hot" style="width:83.1%"></span></span><span class="v">5,9%</span></div>
+<div class="bar"><span>Srbija</span><span class="track"><span class="fill" style="width:62.0%"></span></span><span class="v">4,4%</span></div>
+<div class="bar"><span>Hrvatska</span><span class="track"><span class="fill" style="width:62.0%"></span></span><span class="v">4,4%</span></div>
+<div class="bar"><span>Eurozona</span><span class="track"><span class="fill" style="width:56.3%"></span></span><span class="v">4,0%</span></div>
+<div class="bar"><span>Albanija</span><span class="track"><span class="fill" style="width:47.9%"></span></span><span class="v">3,4%</span></div>
+<div class="bar"><span>Sjeverna Makedonija</span><span class="track"><span class="fill" style="width:46.5%"></span></span><span class="v">3,3%</span></div>
+<div class="bar"><span>Slovenija</span><span class="track"><span class="fill" style="width:46.5%"></span></span><span class="v">3,3%</span></div>
+</div>
+<p class="src">Godišnja inflacija, oktobar 2026, %. Zvanični indeksi potrošačkih cijena; za Hrvatsku i eurozonu harmonizovani indeks (HICP), za Hrvatsku prva procjena. Izvori: ASK, BHAS, Monstat, RZS, HNB, Eurostat; za Albaniju (INSTAT), Sjevernu Makedoniju (MAKSTAT) i Sloveniju (SURS) preko Trading Economics.<br>* Ovaj naziv ne prejudicira stavove o statusu i u skladu je sa Rezolucijom Savjeta bezbjednosti UN 1244/1999 i Mišljenjem Međunarodnog suda pravde o proglašenju nezavisnosti Kosova.</p></div>
+</div></section>
+
+<section class="band" id="nivo"><div class="wrap grid2">
+<div>
+<h2>Jeftiniji od Evrope, osim u korpi i na telefonu</h2>
+<p>Ukupne cijene u Crnoj Gori su na 66% prosjeka EU. Hrana je na 87%, a komunikacije na 106%. Ono što se kupuje svaki dan najbliže je evropskim cijenama, uz platu koja nije evropska.</p>
+<p class="src">Posljednje objavljeno poređenje: Monstat, Komparativni nivoi cijena u 2025, objava 24.6.2026. Novije još nije objavljeno.</p>
+</div>
+<div class="receipt" aria-label="Nivoi cijena u Crnoj Gori, EU = 100">
+<div class="rhead">Nivo cijena prema EU<small>po grupama, prosjek EU = 100, posljednji podaci</small></div>
+<div id="receipt"></div>
+<div class="rfoot">Crna linija je prosjek EU. Bordo: svakodnevna potrošnja koja je skuplja nego što ukupan nivo cijena opravdava.</div>
+</div>
+</div></section>
+
+<section class="band" id="kolac"><div class="wrap grid2">
+<div>
+<h2>Ko uzima najveći dio kolača</h2>
+<p>Banke i telekomi ne žive od cijene na polici. Svih 11 banaka imalo je 2024. dobit od 161,4 miliona €, a naknade i provizije donose trećinu njihovih prihoda. Tri mobilna operatera zaradila su 2024. preko 33 miliona €, uz cijene komunikacija iznad prosjeka EU.</p>
+<p>Trgovački lanci rade sa tankom maržom: pet najvećih je 2025. na 1,19 milijardi € prometa ostavilo oko 36 miliona € dobiti. Kod njih problem nije dobit, nego nivo cijena, koncentracija i ugovori sa dobavljačima. Zato je za markete pravi alat otvorena cijena i nadzor, a za banke i telekom uporedive tarife i više konkurencije.</p>
+</div>
+<div>
+<h3>Neto marža: koliko od svakog eura prometa ostane kao dobit</h3>
+<div class="bars" id="margins"></div>
+<p class="src">Izvori: CBCG i Udruženje banaka CG (2024; prihod banaka izveden iz udjela kamata od 59,72%); Montenegro Business (telekomi 2024); PV Informer (trgovački lanci 2025).</p>
+</div>
+</div></section>
+
+<section class="band alt" id="radi"><div class="wrap">
+<h2>Šta je izmjereno da radi</h2>
+<p>Ovo su mjere čiji je efekat izmjeren, a ne samo najavljen.</p>
+<div class="cards" id="works"></div>
+</div></section>
+
+<section class="band" id="oprez"><div class="wrap grid2">
+<div>
+<h2>Šta ne radi samo od sebe</h2>
+<div class="cards" id="warns" style="grid-template-columns:minmax(0,1fr)"></div>
+</div>
+<div>
+<h3>Hrvatski bojkot 2025: jak udar, kratak dah</h3>
+<div class="bars" id="boycott"></div>
+<p class="src">Iznos fiskalnih računa u maloprodaji, petkom, u odnosu na 17.1.2025. Izvor: Porezna uprava RH (prenijeli HRT, Index.hr, Tportal, Novi list).</p>
+</div>
+</div></section>
+
+<section class="band alt" id="lanac"><div class="wrap">
+<div class="grid2">
+<div>
+<h2>Od granice do police: gdje se cijena sakrije</h2>
+<p>Većina hrane u Crnu Goru stiže iz uvoza. Roba prođe kroz uvoznika i veleprodaju, a nekad su sve karike u istoj grupi firmi. Svaka doda svoj dio. Ograničenje marže na polici vidi samo posljednju kariku.</p>
+<p>Marža je procenat na nabavnu cijenu. Ko drži papir o nabavnoj cijeni, drži i dozvoljenu maržu u eurima. Zato kočnica mora da prati cijeli lanac.</p>
+</div>
+<div>
+<h3>Četiri mjesta gdje kočnica popušta</h3>
+<p class="src" style="margin:0 0 10px">Ovo su mehanizmi, ne optužbe. Gdje pravilo ne gleda, cijena nađe put.</p>
+<ol class="steps">
+<li><div><b>Uvozna cijena od povezanog lica.</b> Kad se roba kupuje od povezane firme u inostranstvu, viša faktura seli zaradu van zemlje i podiže osnovicu za maržu.</div></li>
+<li><div><b>Naknadno knjižno odobrenje.</b> Dobavljač fakturiše punu cijenu, a rabat stigne kasnije kao knjižno odobrenje. Marža se obračuna na fakturu, a stvarna nabavka je jeftinija.</div></li>
+<li><div><b>Marža na maržu.</b> Kad su uvoznik, veleprodaja i maloprodaja povezani, ista roba može da ponese dozvoljenu maržu više puta.</div></li>
+<li><div><b>Naknade dobavljačima.</b> Niža marža može da se nadoknadi naknadama za policu, marketing i logistiku. Dobavljač ih ugradi u cijenu.</div></li>
+</ol>
+</div>
+</div>
+<div class="chain" role="img" aria-label="Lanac od dobavljača u inostranstvu do police, sa četiri označena mjesta gdje se cijena može sakriti">
+<div class="node">Dobavljač<small>u inostranstvu</small></div>
+<div class="link"><b>1</b><b>2</b></div>
+<div class="node">Uvoznik</div>
+<div class="link"><b>3</b></div>
+<div class="node">Veleprodaja</div>
+<div class="link"><b>3</b><b>4</b></div>
+<div class="node">Maloprodaja</div>
+<div class="link"></div>
+<div class="node end">Polica<small>cijena koju kupac vidi</small></div>
+</div>
+<h3>Šta je Srbija upisala u uredbu o maržama</h3>
+<div class="cards">
+<div class="card"><div class="big">20%</div><h3>Marža od prvog prometa</h3><p>Veleprodajna marža najviše 20%, računata od prvog stavljanja robe u promet i na cijenu umanjenu za rabate i popuste.</p><p class="src">Član 4</p></div>
+<div class="card"><div class="big">10%</div><h3>Granica za naknade</h3><p>Sve naknade koje trgovac fakturiše jednom dobavljaču: najviše 10% njegovih faktura. Uz to logistički rabat do 3%, manjak i otpis do 1%.</p><p class="src">Član 5</p></div>
+<div class="card"><div class="big">1.8.2025</div><h3>Zamrznuta fakturna cijena</h3><p>Dobavljač ne može fakturisati više nego tog dana. Izuzeti su svježe voće i povrće, meso, riba, jaja, kafa i kakao.</p><p class="src">Član 3</p></div>
+<div class="card"><div class="big">7 dana</div><h3>Cjenovnici državi</h3><p>Trgovci na malo i veliko svakog ponedjeljka šalju važeće cjenovnike ministarstvu.</p><p class="src">Član 7</p></div>
+</div>
+<p class="src">Izvor: Uredba o posebnim uslovima za obavljanje trgovine za određenu vrstu robe, Službeni glasnik RS 76/2025, 78/2025 i 93/2025 (Ministarstvo unutrašnje i spoljne trgovine Srbije). Poseban efekat ovih odredbi nije izmjeren. Cijela uredba: hrana −4,5% za mjesec dana (NBS).</p>
+<div class="note2">
+<h3>Crna Gora: 60 dana za metodologiju</h3>
+<p>Crna Gora je i do sada ograničavala i veleprodajnu i maloprodajnu maržu. Prva odluka iz 2022. propisala je 5% i 7% za brašno, šećer, ulje i so. Predlog zakona o izuzetnim mjerama kontrole cijena, koji su poslanici četiri kluba većine podnijeli Skupštini početkom decembra 2026, predviđa i prijavu i objavu cjenovnika, a Vladi daje 60 dana da propiše metodologiju. Prema prikazima predloga u medijima, rabati, naknadna odobrenja i povezana lica se ne pominju. U proceduri je i predlog opozicionih poslanika iz novembra, koji uređuje najviše cijene.</p>
+<p>U metodologiji se odlučuje koliko će kočnica držati.</p>
+<p class="src">Izvori: Vlada Crne Gore, saopštenje o ograničenju marži (2022); Dan i MINA, 2.12.2026.</p>
+</div>
+</div></section>
+
+<section class="band ink" id="trziste"><div class="wrap grid2">
+<div>
+<h2>Granice slobodnog tržišta</h2>
+<p>Teza da tržište samo spušta cijene važi tamo gdje ima mnogo igrača i kupac vidi cijenu. Podaci iz 2022-2026. pokazuju gdje to ne važi.</p>
+</div>
+<ol class="steps">
+<li><div><b>Profiti su vukli inflaciju.</b> U eurozoni su profiti kompanija objasnili 45% rasta cijena od početka 2022, uvoz 40%, a rad 25% (MMF, 2023).</div></li>
+<li><div><b>Malo igrača, slaba konkurencija.</b> Tri mobilna operatera drže cijelo tržište, a komunikacije koštaju 106% prosjeka EU. Kad je u Francuskoj 2012. ušao četvrti operater, cijene su pale, a istraživanja pokazuju da su stari operateri prije toga prećutno držali cijene.</div></li>
+<li><div><b>Kupac ne vidi cijenu.</b> Bez obavezne objave cijena nema poređenja. Izrael je to promijenio zakonom i cijene su pale 4-5%.</div></li>
+<li><div><b>Zato država ima posao.</b> Ne da zamrzne cijene, nego da otvori podatke, kazni dogovore i pusti nove igrače. To je pravilo konkurencije, ne protiv tržišta.</div></li>
+</ol>
+</div></section>
+
+<section class="band" id="stan"><div class="wrap grid2">
+<div>
+<h2>Stan: cijena koju polica ne pokazuje</h2>
+<p>Korpa je jedan dio standarda, krov nad glavom drugi. Kvadrat u novogradnji u Podgorici koštao je u trećem kvartalu 2026. prosječno 2.530 €. Tog kvartala nije zabilježena nijedna prodaja u solidarnoj stambenoj izgradnji.</p>
+<p>Država na Veljem brdu najavljuje stanove po 1.000 € po kvadratu. Prva faza ima oko 170 stanova. Građevinske dozvole se očekuju u decembru 2026, konkurs do februara, a useljenje do kraja 2027.</p>
+<p>Austrijsko mjerenje pokazuje kada priuštivi stanovi spuštaju i tržišnu cijenu: kada ih ima dovoljno. Udio neprofitnih stanova veći za 10% znači tržišne kirije niže 30-40 centi po kvadratu.</p>
+<p class="src">Izvori: Monstat, cijene stanova u novogradnji, III kvartal 2026 (objava 19.11.2026); ministar prostornog planiranja u Skupštini, 2.11.2026 (Dan); WIFO, Research Brief 6/2023.</p>
+</div>
+<div>
+<h3>Kvadrat stana u Podgorici</h3>
+<div class="bars">
+<div class="bar"><span>Tržište, novogradnja</span><span class="track"><span class="fill hot" style="width:90.4%"></span></span><span class="v">2.530 €</span><span class="note">prosjek, III kvartal 2026 (Monstat)</span></div>
+<div class="bar"><span>Velje brdo, najava</span><span class="track"><span class="fill" style="width:35.7%"></span></span><span class="v">1.000 €</span><span class="note">cijena za prvu fazu, oko 170 stanova</span></div>
+</div>
+<h3 style="margin-top:26px">Tri uslova da stan po 1.000 € pomjeri tržište</h3>
+<ol class="steps">
+<li><div><b>Obim.</b> Prva faza je oko 170 stanova, a podstanarskih domaćinstava je preko 18.000. Tržište se pomjera tek kad priuštivih stanova bude dovoljno.</div></li>
+<li><div><b>Pravila.</b> Javna rang-lista i pravilo da stan ostane priuštiv i poslije prve prodaje. Udruženje podstanara traži najam umjesto prodaje, a u oktobru 2026. zatražilo je obustavu projekta.</div></li>
+<li><div><b>Rok i račun.</b> Prva najava bila je useljenje sredinom 2026, sadašnji rok je kraj 2027. Objavljen trošak po stanu i izvor novca drže rok pod kontrolom.</div></li>
+</ol>
+<p class="src">Izvori: Strategija stambene politike i popis (Dan, 12.5.2026); Udruženje podstanara (Dan, RTNK); Vlada Crne Gore, predstavljanje projekta, septembar 2024.</p>
+</div>
+</div></section>
+
+<section class="band alt" id="predlozi"><div class="wrap">
+<div class="phead">
+<div>
+<h2>Petnaest predloga za Crnu Goru</h2>
+<p>Crna Gora koristi euro, nema monetarnu politiku i većinu hrane uvozi. Ostaju alati koji djeluju od granice do police i na sektore koji ne zavise od svjetskih cijena. Svaki predlog nosi oznaku koliko je dokazan.</p>
+<div class="legend"><span class="tag t1">Dokazano u svijetu</span><span class="tag t2">Primijenjeno, efekat neizmjeren</span><span class="tag t3">Ideja za provjeru</span></div>
+</div>
+<div class="mapbox">
+<div class="fig" id="mapFig" role="img" aria-label="Predlozi po brzini efekta i trajnosti"><svg id="pmap"></svg></div>
+<p class="src">Brojevi su predlozi ispod. Polje gore desno, brzo i trajno, ostaje prazno: nijedan alat nije oboje, zato kočnica i svjetlo idu u paru.</p>
+</div>
+</div>
+<div class="chips" role="group" aria-label="Filter po oblasti" id="chips"></div>
+<div class="tools"><input type="search" id="pq" placeholder="Pretraži predloge: marža, uvoz, stan..." aria-label="Pretraga predloga"><select id="pst" aria-label="Filter po dokazanosti"><option value="0">Sva dokazanost</option><option value="1">Dokazano u svijetu</option><option value="2">Primijenjeno, efekat neizmjeren</option><option value="3">Ideja za provjeru</option></select><span class="cnt" id="pcnt"></span></div>
+<p class="nema" id="pnema" hidden>Nema predloga za ovu pretragu.</p>
+<div class="pgrid" id="pgrid"></div>
+<div class="nope">
+<h3>Šta ne predlažemo</h3>
+<div class="cards" id="nope"></div>
+</div>
+</div></section>
+
+<section class="band" id="sto"><div class="wrap">
+<h2>Prvih šest mjeseci: redosljed</h2>
+<p>Predlog rasporeda od dana kad krene Euro model. Kočnica ide prva jer je brza, svjetlo odmah iza jer traje.</p>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band" id="mjere"><div class="wrap">
+<h2>Sve mjere, zemlja po zemlja</h2>
+<p>Ista tabela je u fajlu <a href="data/mjere_po_zemljama.csv">data/mjere_po_zemljama.csv</a>. Izvori su u dnu strane.</p>
+<div class="tools"><input type="search" id="mq" placeholder="Pretraži mjere: marža, zamrzavanje, objava cijena..." aria-label="Pretraga mjera"><select id="mz" aria-label="Filter po zemlji"></select><span class="cnt" id="mcnt"></span></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Zemlja</th><th>Mjera</th><th>Period</th><th>Šta je izmjereno</th></tr></thead><tbody id="tbl"></tbody></table></div>
+</div></section>
+
+<section class="band alt" id="izvori"><div class="wrap grid2">
+<div>
+<h2>Izvori i metod</h2>
+<p>Svaka brojka ima izvor i ocjenu pouzdanosti. Izvori se biraju po hijerarhiji: zvanična statistika i propisi, zatim centralne banke, međunarodne institucije i recenzirani radovi, pa tek onda mediji i agregatori, uz naznaku. Efekti mjera ocijenjeni su skalom dokaza izvedenom iz Merilendske skale naučnih metoda, a okvir kvaliteta prati Kodeks prakse evropske statistike. Cio postupak, registar pouzdanosti i pravila ispravki su u <a href="metodologija.html">metodologiji</a>.</p>
+<p>Podaci su otvoreni (CC BY 4.0). Preuzmi CSV, otvori ga u Excelu, napravi svoj grafik ili prijavi grešku kroz GitHub. Svaka ispravka sa izvorom ulazi.</p>
+<p><a class="btn" href="https://github.com/radovansusic/standard-bez-poskupljenja" id="repo2">Uzmi podatke</a></p>
+<ul class="dl"><li><a href="data/inflacija_cg_mjesecno.csv">inflacija, mjesečno</a></li><li><a href="data/inflacija_po_grupama_2026_10.csv">inflacija po grupama</a></li><li><a href="data/inflacija_region_2026_10.csv">region</a></li><li><a href="data/projekcije_2027.csv">projekcije 2027</a></li><li><a href="data/nivo_cijena_eu100_2025.csv">nivo cijena prema EU</a></li><li><a href="data/mjere_po_zemljama.csv">mjere</a></li><li><a href="data/predlozi.csv">predlozi</a></li><li><a href="data/izvori.csv">izvori</a></li></ul>
+<details><summary>Ograničenja ove analize</summary><p>Efekti mjera kontrole cijena u regionu uglavnom nisu nezavisno evaluirani. Uporedivost CPI serija za 2025. i 2026. ograničena je promjenom klasifikacije. Procjena MMF-a za 2027. je preliminarna projekcija osoblja, ne usvojena prognoza. Poređenje regiona miješa nacionalne indekse (CPI) i harmonizovani indeks (HICP); za Albaniju, Sjevernu Makedoniju i Sloveniju brojka je preuzeta preko Trading Economics, ne iz saopštenja zavoda.</p></details>
+</div>
+<div><div class="tools"><input type="search" id="sq" placeholder="Pretraži izvore: Monstat, Eurostat, MMF..." aria-label="Pretraga izvora"><span class="cnt" id="scnt"></span></div><ul id="src" style="padding-left:18px;margin:0"></ul></div>
+</div></section>
+
+<footer class="band ink foot"><div class="wrap footgrid"><a href="https://schule.co.me/" aria-label="Schule" class="flogo"><svg xmlns="http://www.w3.org/2000/svg" width="813" height="131" viewBox="0 0 813.22 131.17" role="img" aria-labelledby="t"><title id="t">SCHULE</title>
+  <path fill="#FAF9F7" d="M34.64,6.81c-3.27,0.09 -6.58,0.45 -8,0.85c-0.58,0.16 -1.66,0.39 -2.39,0.50c-1.23,0.18 -3.90,1.01 -4.85,1.50c-0.20,0.10 -0.77,0.33 -1.26,0.51c-0.84,0.30 -1.29,0.53 -3.73,1.91c-6.52,3.67 -11.85,11.39 -13.35,19.34c-0.24,1.29 -0.46,1.86 -0.81,2.15c-0.28,0.23 -0.29,10.69 -0.01,10.79c0.30,0.11 0.57,0.79 0.81,2.07c1.11,5.83 4.85,11.89 10.00,16.18c2.79,2.33 8.95,6.02 12.75,7.64c0.51,0.22 1.58,0.69 2.37,1.04c0.79,0.35 1.83,0.80 2.31,1.00c0.48,0.19 1.49,0.61 2.25,0.93c0.75,0.32 1.85,0.76 2.43,0.99c0.58,0.22 1.70,0.68 2.5,1.00c0.79,0.32 1.83,0.74 2.31,0.93c0.48,0.19 1.46,0.61 2.18,0.93c0.72,0.32 1.79,0.78 2.37,1.02c0.58,0.24 1.11,0.48 1.18,0.53c0.06,0.05 0.94,0.47 1.93,0.94c0.99,0.46 2.12,1.04 2.5,1.28c0.37,0.23 1.19,0.75 1.82,1.14c6.30,3.94 10.11,9.09 10.93,14.75c0.16,1.16 0.17,5.24 0.00,6.48c-0.75,5.66 -4.76,10.63 -10.51,13.03c-3.53,1.47 -7.16,2.09 -12.18,2.09c-4.95,0 -6.94,-0.26 -11.18,-1.48c-2.70,-0.78 -5.66,-2.17 -8.62,-4.06l-2.01,-1.28l-1.56,-1.67c-2.66,-2.84 -4.02,-4.89 -5.02,-7.58c-0.98,-2.63 -1.13,-4.05 -1.17,-11.42l-0.02,-5.33l-0.25,-0.35c-0.54,-0.73 -0.85,-0.80 -3.67,-0.76c-2.80,0.03 -3.07,0.10 -3.35,0.82c-0.08,0.21 -0.15,4.48 -0.19,12.08c-0.07,13.41 -0.17,16.33 -0.56,17.58c-0.14,0.46 -0.31,0.87 -0.38,0.91c-0.07,0.04 -0.12,1.49 -0.12,3.73v3.66l0.46,0.07c0.71,0.11 4.53,0.08 5.08,-0.03c1.01,-0.23 1.40,-0.75 2.03,-2.70c2.14,-6.67 1.88,-6.36 3.79,-4.64c2.73,2.47 7.99,5.66 10.37,6.28c0.44,0.11 1.13,0.34 1.54,0.50c1.26,0.51 3.60,1.18 4.77,1.36c0.61,0.09 2.08,0.33 3.25,0.52l2.12,0.34l3.56,0.00c2.84,0.00 3.78,-0.03 4.68,-0.20c0.61,-0.11 1.82,-0.27 2.68,-0.34c2.93,-0.25 5.88,-0.89 7.70,-1.69c0.35,-0.15 0.97,-0.37 1.37,-0.49c1.19,-0.34 4.86,-2.19 6.48,-3.27c7.39,-4.92 12.10,-12.30 13.89,-21.79c0.44,-2.36 0.34,-10.57 -0.14,-12.41c-0.09,-0.35 -0.32,-1.20 -0.49,-1.88c-1.34,-5.17 -4.88,-10.24 -9.77,-13.98c-3.01,-2.30 -8.51,-5.41 -12.72,-7.17c-4.01,-1.68 -7.95,-3.25 -11.31,-4.51c-0.72,-0.27 -1.44,-0.56 -1.60,-0.64c-0.15,-0.08 -0.57,-0.25 -0.93,-0.38c-0.56,-0.20 -1.27,-0.49 -4.74,-1.95c-10.23,-4.30 -16.33,-9.83 -18.31,-16.61c-0.66,-2.26 -0.79,-3.24 -0.80,-6.05c-0.00,-2.70 0.12,-3.70 0.74,-5.78c2.27,-7.60 8.84,-11.89 19.10,-12.47c12.44,-0.71 22.10,3.79 26.11,12.19c1.28,2.69 1.33,3.09 1.43,11.07c0.08,6.80 0.07,6.70 0.76,7.06c0.51,0.26 5.59,0.27 6.10,0.01c0.70,-0.36 0.69,-0.19 0.78,-9.00c0.07,-7.98 0.10,-8.55 0.54,-10.81c0.10,-0.51 0.29,-1.83 0.44,-2.92c0.14,-1.09 0.37,-2.49 0.50,-3.10c0.13,-0.61 0.35,-1.87 0.49,-2.80c0.13,-0.93 0.39,-2.23 0.56,-2.89c0.92,-3.50 0.65,-3.88 -2.82,-3.88c-3.03,0 -2.99,-0.02 -4.71,2.81c-2.78,4.59 -2.63,4.50 -4.42,2.85c-2.94,-2.70 -7.36,-5.01 -11.01,-5.74c-0.56,-0.11 -1.53,-0.34 -2.15,-0.50c-1.83,-0.48 -7.65,-0.93 -10.81,-0.84M129.83,6.94c-2.95,0.19 -5.47,0.47 -6.52,0.72c-0.67,0.16 -1.84,0.38 -2.60,0.49c-1.36,0.20 -3.47,0.76 -5.37,1.43c-0.55,0.19 -1.50,0.52 -2.12,0.72c-7.60,2.51 -15.75,8.66 -20.85,15.74c-4.21,5.85 -7.60,13.65 -9.14,21.03c-0.95,4.57 -1.09,5.55 -1.42,9.93c-0.55,7.27 -0.65,12.45 -0.26,14.93c0.06,0.44 0.24,2.18 0.38,3.85c0.14,1.67 0.33,3.44 0.42,3.93c0.65,3.56 0.98,5.18 1.19,5.86c0.13,0.42 0.32,1.19 0.43,1.71c0.21,1.04 1.14,3.93 1.97,6.19c5.07,13.72 15.42,24.15 28.20,28.43c3.38,1.13 7.10,2.04 9.43,2.31c0.96,0.11 2.28,0.28 2.93,0.39c0.93,0.15 2.29,0.20 6.5,0.21l5.31,0.01l2.5,-0.28c4.31,-0.49 5.78,-0.77 8.56,-1.66c0.44,-0.14 1.31,-0.41 1.93,-0.60c1.33,-0.41 4.74,-2.00 6.52,-3.04c4.28,-2.52 8.34,-6.53 11.11,-10.98c0.86,-1.39 2.71,-5.03 3.00,-5.91c0.11,-0.34 0.41,-1.13 0.67,-1.75c0.87,-2.08 2.05,-6.10 2.03,-6.90c-0.01,-0.51 -0.41,-1.07 -0.94,-1.32c-0.37,-0.17 -3.38,-0.79 -4.52,-0.93c-1.07,-0.12 -1.77,0.68 -2.19,2.55c-0.14,0.65 -0.39,1.50 -0.55,1.89c-0.15,0.39 -0.38,1.07 -0.49,1.52c-0.25,0.98 -1.98,4.79 -2.84,6.24c-4.21,7.16 -9.83,11.53 -17.53,13.63c-0.75,0.20 -1.65,0.45 -2,0.55c-3.03,0.85 -14.38,0.66 -17.52,-0.29c-0.67,-0.20 -1.59,-0.48 -2.03,-0.61c-9.47,-2.86 -16.18,-9.71 -20.14,-20.58c-1.07,-2.93 -2.51,-8.64 -2.85,-11.25c-0.07,-0.61 -0.28,-1.84 -0.44,-2.72c-0.64,-3.38 -1.06,-14.27 -0.81,-20.96c0.28,-7.62 0.52,-10.88 0.89,-12.30c0.12,-0.48 0.29,-1.39 0.37,-2.01c0.07,-0.61 0.30,-1.82 0.50,-2.68c0.19,-0.85 0.41,-1.92 0.49,-2.37c0.12,-0.77 0.30,-1.39 1.59,-5.5c0.94,-3.02 1.02,-3.23 2.23,-5.57c3.66,-7.16 7.95,-11.64 13.90,-14.56c2.75,-1.34 4.54,-1.91 8.27,-2.60c7.89,-1.47 17.38,-0.20 23.62,3.16c5.79,3.12 9.97,8.37 11.30,14.20c0.10,0.44 0.31,1.15 0.46,1.56l0.28,0.75l0.02,4.35c0.02,5.02 0.02,5.05 0.61,5.57l0.43,0.38l2.71,-0.00c3.00,-0.00 3.20,-0.04 3.55,-0.74l0.21,-0.43l0.00,-6c0.00,-4.35 0.05,-6.46 0.18,-7.68c0.09,-0.92 0.32,-3.06 0.50,-4.75c0.17,-1.68 0.45,-3.76 0.62,-4.62c0.16,-0.85 0.36,-2.12 0.44,-2.81c0.07,-0.68 0.30,-1.98 0.49,-2.87c0.19,-0.89 0.42,-2.28 0.51,-3.09c0.26,-2.44 0.08,-2.59 -3.07,-2.59c-2.84,0 -3.21,0.19 -4.31,2.24c-1.12,2.09 -2.76,4.94 -2.97,5.14c-0.51,0.50 -0.97,0.34 -2.41,-0.85c-1.60,-1.33 -3.23,-2.41 -5.25,-3.46c-2.44,-1.27 -6.43,-2.69 -8.98,-3.20c-0.99,-0.19 -2.00,-0.41 -2.23,-0.48c-1.76,-0.53 -10.80,-0.94 -14.95,-0.67M186.41,9.23c-0.47,0.06 -0.77,0.19 -1,0.42l-0.32,0.32v2.17v2.17l0.24,0.27c0.53,0.59 0.46,0.58 8.32,0.65c8.08,0.07 7.87,0.05 8.18,0.78c0.25,0.61 0.26,98.97 0.00,99.59c-0.34,0.81 0.13,0.77 -8.33,0.83l-7.71,0.06l-0.26,0.23c-0.40,0.36 -0.51,0.98 -0.51,2.86c-0.00,1.92 0.13,2.42 0.72,2.71c0.48,0.23 7.94,0.39 14.52,0.30c2.92,-0.03 11.52,-0.06 19.12,-0.04c7.59,0.01 14.18,0.02 14.64,0.02c1.60,-0.00 1.77,-0.29 1.77,-3.03c0.00,-2.17 -0.10,-2.69 -0.64,-2.95c-0.12,-0.05 -3.66,-0.13 -7.87,-0.17l-7.65,-0.06l-0.34,-0.34l-0.34,-0.34l-0.03,-22.86l-0.03,-22.86l0.36,-0.40l0.36,-0.40h29.38h29.38l0.34,0.34l0.34,0.34v22.93v22.93l-0.34,0.34l-0.34,0.34l-7.65,0.06c-8.10,0.06 -8.03,0.06 -8.36,0.65c-0.17,0.32 -0.29,3.29 -0.16,4.17c0.06,0.40 0.20,0.69 0.45,0.95l0.37,0.37l3.83,-0.03c3.52,-0.03 23.29,-0.06 27.08,-0.04c2.11,0.01 9.37,0.01 14.06,-0.00c5.02,-0.01 4.93,0.03 4.93,-2.94c0,-2.04 -0.11,-2.45 -0.84,-2.84l-0.40,-0.22l-7.46,-0.06l-7.46,-0.06l-0.34,-0.34l-0.34,-0.34l-0.03,-49.67c-0.02,-31.48 0.01,-49.79 0.08,-49.99c0.27,-0.72 0.07,-0.70 7.95,-0.74l7.23,-0.03l0.55,-0.30c0.88,-0.48 1.05,-0.90 1.10,-2.74c0.05,-1.83 -0.08,-2.52 -0.57,-2.84l-0.33,-0.21h-24.44h-24.44l-0.40,0.21c-0.57,0.31 -0.69,0.88 -0.63,3.14c0.04,2.02 0.12,2.29 0.72,2.57c0.23,0.11 2.29,0.16 7.85,0.19c8.00,0.04 7.88,0.03 8.21,0.67c0.24,0.47 0.29,44.92 0.04,45.62c-0.28,0.80 1.88,0.75 -29.96,0.75c-20.89,0 -29.09,-0.03 -29.38,-0.13c-0.84,-0.29 -0.79,1.49 -0.77,-23.38c0.01,-13.17 0.06,-22.61 0.13,-22.78c0.25,-0.67 0.08,-0.66 8.24,-0.75c8.09,-0.08 8.05,-0.08 8.40,-0.71c0.09,-0.17 0.17,-0.96 0.20,-2.09c0.05,-2.04 -0.07,-2.62 -0.63,-3.05l-0.35,-0.26l-23.89,-0.01c-13.14,-0.00 -24.2,0.02 -24.57,0.08M319.66,9.22c-1.07,0.17 -1.34,0.90 -1.22,3.28c0.08,1.61 0.30,2.16 0.99,2.51l0.45,0.22l7.30,0.03l7.30,0.03l0.32,0.21c0.65,0.43 0.62,-1.31 0.69,33.01c0.07,31.54 0.10,34.18 0.49,38.93c0.14,1.72 0.19,2.05 0.85,5.62c2.20,11.89 8.03,20.68 17.09,25.76c2.67,1.50 5.64,2.73 8.10,3.37c0.75,0.19 1.59,0.44 1.87,0.55c0.44,0.18 1.37,0.40 4.70,1.12c0.45,0.09 2.11,0.29 3.68,0.42c1.57,0.13 3.54,0.31 4.36,0.40c2.82,0.29 11.20,0.21 14.06,-0.12c4.02,-0.48 7.39,-1.18 9.00,-1.86c0.30,-0.13 0.89,-0.33 1.31,-0.45c4.78,-1.39 11.05,-5.74 14.60,-10.13c4.46,-5.53 7.88,-14.17 8.46,-21.38c0.07,-0.90 0.28,-2.61 0.46,-3.81l0.33,-2.17l0.04,-34.35l0.04,-34.35l0.34,-0.34l0.34,-0.34l4.05,-0.08c2.23,-0.04 5.65,-0.06 7.61,-0.04c4.77,0.05 4.56,0.19 4.56,-3.02c0,-2.25 -0.07,-2.57 -0.67,-2.88c-0.35,-0.18 -38.41,-0.33 -39.88,-0.16c-0.51,0.06 -0.76,0.16 -1.03,0.44l-0.36,0.36l0.03,2.31l0.03,2.31l0.28,0.28l0.28,0.28l7.65,0.06l7.65,0.06l0.34,0.22c0.68,0.44 0.64,-1.28 0.68,31.08c0.04,33.38 -0.01,38.05 -0.52,41.68c-0.17,1.23 -0.42,3.17 -0.55,4.31c-0.14,1.20 -0.35,2.37 -0.50,2.81c-0.14,0.41 -0.59,1.73 -1.00,2.93c-3.62,10.73 -9.70,16.41 -20.50,19.14c-3.33,0.84 -9.57,1.21 -14.70,0.86c-10.13,-0.68 -17.07,-4.51 -21.22,-11.72c-1.62,-2.83 -3.48,-8.04 -3.95,-11.12c-0.13,-0.89 -0.36,-2.17 -0.50,-2.85c-0.25,-1.21 -0.32,-2.00 -0.90,-8.92l-0.28,-3.43v-32.00v-32.00l0.21,-0.33c0.42,-0.65 0.25,-0.63 8.30,-0.66l7.52,-0.02l0.32,-0.21c0.49,-0.32 0.56,-0.67 0.56,-2.75c0,-2.08 -0.09,-2.56 -0.60,-2.90l-0.33,-0.22l-24.06,-0.01c-13.23,-0.00 -24.31,0.02 -24.61,0.07M448.96,9.19c-1.11,0.14 -1.33,0.57 -1.40,2.79c-0.07,2.00 0.11,2.68 0.86,3.07l0.41,0.21l7.25,0.01l7.25,0.01l0.39,0.21c0.22,0.12 0.45,0.38 0.53,0.61c0.23,0.68 0.19,98.98 -0.04,99.55c-0.34,0.81 -0.23,0.80 -8.19,0.80c-8.08,0 -7.69,-0.04 -8.07,0.96c-0.17,0.46 -0.22,0.96 -0.23,2.28c-0.00,1.85 0.09,2.21 0.72,2.68l0.35,0.26l42.14,-0.03c27.03,-0.02 42.28,-0.08 42.53,-0.15c1.09,-0.34 1.13,-0.62 1.07,-6.99c-0.03,-3.39 0.01,-6.60 0.15,-9.75c0.49,-11.46 0.58,-13.43 0.76,-15.33c0.33,-3.62 -0.01,-4.16 -2.62,-4.16c-2.54,0.00 -2.53,-0.00 -3.64,4.49c-0.17,0.72 -0.48,1.87 -0.68,2.56c-0.19,0.68 -0.43,1.67 -0.53,2.18c-0.09,0.51 -0.29,1.24 -0.44,1.62c-0.14,0.37 -0.40,1.24 -0.58,1.92c-0.17,0.68 -0.37,1.34 -0.43,1.46c-0.06,0.12 -0.28,0.83 -0.48,1.57c-0.82,3.06 -2.50,7.33 -3.67,9.34c-1.48,2.55 -2.77,3.66 -5.14,4.39l-0.74,0.23h-17.06c-18.39,0 -17.65,0.02 -18.01,-0.65c-0.14,-0.27 -0.17,-7.90 -0.17,-49.80v-49.47l0.34,-0.34l0.34,-0.34l7.65,-0.06c8.37,-0.06 8.08,-0.04 8.41,-0.81c0.25,-0.61 0.24,-4.17 -0.01,-4.68c-0.37,-0.72 1.22,-0.68 -24.68,-0.69c-13.16,-0.00 -24.10,0.00 -24.31,0.03M540.85,9.23c-1.25,0.21 -1.62,0.97 -1.55,3.17c0.04,1.50 0.22,1.98 0.87,2.47c0.51,0.38 1.75,0.44 8.75,0.45c6.58,0.00 6.75,0.02 7.10,0.54c0.25,0.38 0.33,98.89 0.08,99.66c-0.11,0.34 -0.27,0.54 -0.59,0.69l-0.43,0.21l-7.25,0.00l-7.25,0.00l-0.38,0.23c-0.59,0.36 -0.81,0.96 -0.88,2.48c-0.10,2.09 0.28,2.95 1.48,3.28c0.35,0.09 13.17,0.13 43.74,0.12c47.10,-0.01 43.82,0.04 44.31,-0.70l0.22,-0.34l0.08,-8.69c0.04,-4.78 0.14,-9.53 0.22,-10.56c0.25,-3.32 0.49,-7.36 0.65,-10.99c0.22,-5.10 0.27,-5.00 -2.59,-4.98c-1.43,0.00 -1.85,0.05 -2.10,0.21c-0.56,0.37 -0.98,1.48 -1.37,3.63c-0.11,0.61 -0.33,1.54 -0.50,2.06c-0.16,0.51 -0.39,1.33 -0.49,1.81c-0.10,0.48 -0.33,1.29 -0.50,1.81c-0.16,0.51 -0.39,1.35 -0.50,1.87c-0.18,0.88 -0.35,1.45 -1.31,4.43c-0.22,0.68 -0.53,1.67 -0.68,2.18c-1.80,6.08 -4.42,10.09 -7.26,11.11c-1.76,0.63 -1.98,0.64 -20.98,0.60l-17.63,-0.03l-0.33,-0.21c-0.65,-0.42 -0.62,0.69 -0.60,-22.86c0.02,-23.59 -0.00,-22.58 0.65,-22.92c0.54,-0.28 24.70,-0.26 25.24,0.01c0.73,0.38 0.73,0.36 0.73,8.05c0,7.73 -0.00,7.63 0.77,8.12l0.41,0.25l2.37,-0.04c2.63,-0.04 3.15,-0.17 3.50,-0.85c0.25,-0.48 0.27,-36.23 0.02,-36.73c-0.32,-0.64 -0.79,-0.74 -3.43,-0.74c-2.69,-0.00 -3.12,0.09 -3.45,0.73c-0.17,0.32 -0.19,1.19 -0.19,6.60c-0.00,6.79 -0.02,7.02 -0.66,7.41l-0.39,0.24l-12.28,0.00c-13.41,0.00 -12.87,0.02 -13.15,-0.70c-0.07,-0.19 -0.11,-8.85 -0.11,-22.99v-22.67l0.36,-0.40l0.36,-0.40h20.04c16.25,0 20.17,0.03 20.76,0.16c0.74,0.17 1.35,0.59 1.83,1.27c0.71,1 1.15,5.09 1.49,13.93c0.34,8.79 0.62,11.66 1.20,12.20l0.31,0.29l1.77,0.04l1.77,0.04l0.38,-0.32c0.23,-0.20 0.42,-0.51 0.51,-0.85c0.49,-2.02 0.91,-3.96 1.08,-5.03c0.10,-0.68 0.30,-1.67 0.43,-2.18c0.13,-0.51 0.35,-1.66 0.50,-2.56c0.14,-0.89 0.37,-2.05 0.50,-2.58c0.13,-0.52 0.36,-1.65 0.50,-2.5c0.14,-0.84 0.36,-1.96 0.49,-2.48c0.13,-0.51 0.37,-1.80 0.55,-2.87c0.17,-1.06 0.39,-2.19 0.49,-2.51c0.09,-0.32 0.27,-1.19 0.38,-1.93c0.11,-0.74 0.34,-1.89 0.50,-2.54c0.88,-3.54 0.91,-5.70 0.07,-6.14c-0.37,-0.19 -87.54,-0.29 -88.68,-0.10"/>
+  <path fill="#FAF9F7" d="M742.28,54.37c28.79,0 53.58,17.14 64.71,41.78c-6.41,4.83 -14.15,8.00 -22.58,8.84c-7.56,-15.63 -23.58,-26.42 -42.12,-26.42c-1.15,0 -2.30,0.04 -3.44,0.12c-2.54,-5.64 -3.96,-11.90 -3.96,-18.50c0,-1.85 0.11,-3.67 0.32,-5.47c2.32,-0.23 4.69,-0.34 7.07,-0.34zM695.50,125.35c0,1.78 0.09,3.54 0.29,5.27c-8.74,-1.08 -16.99,-3.76 -24.45,-7.74c0.86,-25.42 15.10,-47.44 35.90,-59.27c0.41,8.92 2.43,17.43 5.78,25.23c-10.68,8.57 -17.52,21.73 -17.52,36.50z M708.92,60.19c0,-15.47 4.95,-29.78 13.35,-41.45c7.61,3.23 14.15,8.51 18.93,15.14c-5.10,7.49 -8.09,16.55 -8.09,26.30c0,9.75 2.98,18.80 8.09,26.30c-4.78,6.63 -11.32,11.90 -18.93,15.14c-8.40,-11.66 -13.35,-25.97 -13.35,-41.45zM779.89,106.97c10.41,0 20.04,-3.40 27.81,-9.16c3.26,7.75 5.19,16.20 5.50,25.07c-9.93,5.29 -21.27,8.28 -33.31,8.28c-13.11,0 -25.40,-3.55 -35.94,-9.76c7.31,-4.70 13.73,-10.68 18.93,-17.62c5.27,2.05 11.00,3.18 17.00,3.18z M775.64,60.19c0,0.17 -0.00,0.34 -0.00,0.51c-7.56,-3.91 -15.90,-6.53 -24.72,-7.57c-2.44,-16.10 -13.09,-29.52 -27.56,-35.82c5.20,-6.84 11.62,-12.72 18.93,-17.30c20.03,12.54 33.35,34.81 33.35,60.19zM704.66,131.17c-2.38,0 -4.75,-0.11 -7.07,-0.34c-0.21,-1.79 -0.32,-3.62 -0.32,-5.47c0,-6.59 1.41,-12.85 3.96,-18.50c1.13,0.08 2.28,0.12 3.44,0.12c18.53,0 34.55,-10.78 42.12,-26.42c8.42,0.83 16.17,4.00 22.58,8.84c-11.13,24.63 -35.92,41.78 -64.71,41.78z"/>
+</svg></a><div>Standard bez poskupljenja. Stanje podataka: 3. decembar 2026.<br>Podaci su otvoreni, ispravke su dobrodošle. Kontakt: radovan.susic@gmail.com<br><a href="https://schule.co.me/">schule.co.me</a> · <a href="https://menhuadria.com/">menhuadria.com</a> · <a href="https://github.com/radovansusic/standard-bez-poskupljenja">GitHub</a></div></div></footer>
+
+<script>
+{
+const rec=[["Ukupno",66],["Hrana i pića",87],["Alkohol i duvan",70],["Odjeća",95],["Obuća",99],["Energija",46],["Namještaj",80],["Kućni aparati",94],["Informatička opr.",105],["Vozila",94],["Usluge prevoza",72],["Komunikacije",106],["Restorani, hoteli",67]];
+const max=115;
+document.getElementById('receipt').innerHTML=rec.map(([l,v])=>{const hot=l==="Hrana i pića"||l==="Komunikacije";return `<div class="rrow"><span class="lbl">${l}</span><span class="track"><span class="fill${hot?' hot':''}" style="width:${v/max*100}%"></span><span class="eu" style="left:${100/max*100}%"></span></span><span class="v">${v}</span></div>`}).join('');
+
+const rec26=[["Prevoz",20.3],["Alkohol i duvan",10.2],["Komunikacije",5.8],["Restorani",5.8],["Lična njega",4.9],["Zdravlje",4.4],["Rekreacija",4.1],["Pokućstvo",3.7],["Hrana i pića",3.5],["Odjeća i obuća",3.5],["Osiguranje",2.7],["Stanovanje",1.9],["Obrazovanje",0.3]];
+document.getElementById('receipt26').innerHTML=rec26.map(([l,v])=>`<div class="rrow"><span class="lbl">${l}</span><span class="track"><span class="fill${v>5.9?' hot':''}" style="width:${v/22*100}%"></span><span class="eu" style="left:${5.9/22*100}%"></span></span><span class="v">+${String(v).replace('.',',')}</span></div>`).join('');
+
+const infl=[2.8,2.8,2.6,3.4,3.9,4.2,4.5,4.6,4.9,4.8,4.2,4.0,2.9,2.6,3.1,3.8,3.6,3.6,3.8,4.5,5.2,5.9];
+const mon=["01/25","02","03","04/25","05","06","07/25","08","09","10/25","11","12","01/26","02","03","04/26","05","06","07/26","08","09","10/26"];
+const s=document.getElementById('infl');
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,nar=W<520,ml=34,mr=nar?110:132,mt=26,mb=30,iw=W-ml-mr,ih=H-mt-mb,ym=10;
+const x=i=>ml+i*iw/(infl.length-1),y=v=>mt+ih-v/ym*ih;
+let g='';for(let t=0;t<=10;t+=2){g+=`<line x1="${ml}" x2="${W-8}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)"/><text x="${ml-8}" y="${y(t)+5}" text-anchor="end">${t}</text>`}
+[[0,'2025'],[12,'2026']].forEach(([i,l])=>{g+=`<text x="${x(i)}" y="${H-8}" text-anchor="start">${l}</text>`});
+const p25=infl.slice(0,13).map((v,i)=>`${x(i)},${y(v)}`).join(' '),p26=infl.slice(12).map((v,i)=>`${x(i+12)},${y(v)}`).join(' ');
+const lx=x(infl.length-1),ly=y(5.9),px=W-mr+22;
+g+=`<polygon points="${x(12)},${y(0)} ${p26} ${lx},${y(0)}" fill="var(--bordo)" opacity=".12"/><polyline points="${p25}" fill="none" stroke="var(--grey)" stroke-width="2.5"/><polyline points="${p26}" fill="none" stroke="var(--bordo)" stroke-width="3"/>`;
+[[9,nar?'~9% MMF':'oko 9% MMF',1],[7.6,'7,6% budžet',1],[3.7,nar?'3,7% bez':'3,7% bez modela',0]].forEach(([v,l,h])=>{g+=`<line x1="${lx}" y1="${ly}" x2="${px}" y2="${y(v)}" stroke="${h?'var(--bordo)':'var(--mute)'}" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="${px}" cy="${y(v)}" r="6" fill="${h?'var(--bordo)':'var(--bg)'}" stroke="${h?'var(--bordo)':'var(--mute)'}" stroke-width="2"/><text x="${px+11}" y="${y(v)+5}" style="font-weight:700;fill:${h?'var(--bordo)':'var(--mute)'};font-size:${nar?12:14}px">${l}</text>`});
+g+=`<text x="${px}" y="${H-8}" text-anchor="middle">2027</text><circle cx="${lx}" cy="${y(4)}" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="${lx-10}" y="${y(4)+18}" text-anchor="end">eurozona 4,0%</text><circle cx="${lx}" cy="${ly}" r="6" fill="var(--bordo)" stroke="var(--bg)" stroke-width="2"/><text x="${lx-10}" y="${ly-12}" text-anchor="end" style="font-size:18px;font-weight:700;fill:var(--ink)">5,9%</text>`;
+s.innerHTML=g};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+const mg=[["Banke (11), 2024",32.2,"dobit 161,4 mil €"],["Mtel, 2024",14.3,"dobit 14,9 mil €, EBITDA 47,8 mil €"],["Crnogorski Telekom, 2024",6.4,"dobit 5,8 mil €; 2025: 7,7 mil €"],["5 trgovačkih lanaca, 2025",3.0,"dobit 36,1 mil € na 1,19 mlrd € prometa"]];
+document.getElementById('margins').innerHTML=mg.map(([l,v,n],i)=>`<div class="bar"><span>${l}</span><span class="track"><span class="fill${i<2?' hot':''}" style="width:${v/35*100}%"></span></span><span class="v">${String(v).replace('.',',')}%</span><span class="note">${n}</span></div>`).join('');
+
+const works=[["−4-5%","Izrael, od 2015","Zakon je obavezao lance da sve cijene objave na internetu. Cijene obuhvaćenih artikala pale su 4-5% u odnosu na kontrolnu grupu.","Ater i Rigbi, AEJ: Microeconomics 2023"],["−4,5%","Srbija, septembar 2025","Marža najviše 20% na 23 kategorije. Hrana i bezalkoholna pića pojeftinili su 4,5% za mjesec dana, a inflacija pala na 2,9%.","Narodna banka Srbije"],["~100%","Portugal, 2023","PDV 0% na 46 namirnica. Do kupaca je stiglo 99,2% sniženja; pri ukidanju cijene su vraćene za oko 70%.","Banco de Portugal, WP 2024/04"],["−20%","Francuska, 2011-2014","Ulazak četvrtog mobilnog operatera. Indeks cijena usklađen za kvalitet pao je oko 20%.","Nicolle, Grzybowski, Zulehner 2018"],["4 → 31 cent","Crna Gora, mart 2026","Niže akcize i sedmični obračun cijena goriva: dizel poskupio 4 centa umjesto projektovanih 31.","Vlada Crne Gore"]];
+document.getElementById('works').innerHTML=works.map(([b,t,p,s])=>`<div class="card"><div class="big">${b}</div><h3>${t}</h3><p>${p}</p><p class="src">${s}</p></div>`).join('');
+
+const warns=[["Mađarska 2022-2023","Cijene šest namirnica zamrznute. Trgovci su podigli cijene svega van spiska, a hrana je imala najveću inflaciju u EU (MMF)."],["Čile, objava cijena goriva","Javne cijene bez nadzora podigle su marže pumpi u prosjeku 9% (Luco, AEJ 2019). Objava cijena mora ići uz agenciju za konkurenciju."],["Marža ne kontroliše nabavnu cijenu","Ako dobavljač poskupi robu, cijena raste i uz istu maržu. Zato kočnica mora biti kratka i praćena."]];
+document.getElementById('warns').innerHTML=warns.map(([t,p])=>`<div class="card warn"><h3>${t}</h3><p>${p}</p></div>`).join('');
+
+const bk=[["24.1.",-53],["31.1.",-44],["7.2.",-21],["14.2.",-4],["21.2.",-4]];
+document.getElementById('boycott').innerHTML=bk.map(([d,v],i)=>`<div class="bar"><span>Petak ${d}</span><span class="track"><span class="fill${i===0?' hot':''}" style="width:${-v/55*100}%"></span></span><span class="v">${v}%</span></div>`).join('');
+
+const rows=[["Izrael","Obavezna online objava cijena","od 2015","cijene −4-5% prema kontrolnoj grupi"],["Srbija","Marža do 20%, 23 kategorije","9/2025-2/2026","hrana −4,5% za mjesec; inflacija 2,9%"],["Srbija","Marža od prvog prometa, poslije rabata; naknade dobavljaču do 10%","9/2025-2/2026","dio iste uredbe; poseban efekat nije izmjeren"],["Hrvatska","Ograničene cijene, do 100 proizvoda","od 9/2022","mlijeko −35%, inflacija najviše −0,4 p.p. (HNB)"],["Hrvatska","Dnevni mašinski čitljivi cjenovnici, sidrena cijena","od 5/2025","evaluacija nije objavljena"],["Hrvatska","Bojkot trgovina","1-2/2025","promet −53% prvog petka, −4% četiri sedmice kasnije"],["Mađarska","Zamrznute cijene 6 namirnica","2/2022-7/2023","neefikasno: rast cijena van spiska (MMF)"],["Mađarska","Marža do 10% na 30 proizvoda","od 3/2025","tehnički efekat −1,4 p.p., privremen (MNB)"],["Republika Srpska","Marže 6% / 8%","2026","produženo do 31.12.2026"],["Portugal","PDV 0% na 46 namirnica","4/2023-1/2024","prenos 99,2%, pri ukidanju ~70%"],["Čile","Objava cijena goriva","od 2/2012","marže +9%"],["Francuska","Četvrti mobilni operater","od 1/2012","cijene −20% (usklađeno za kvalitet)"],["Crna Gora","Ograničenja marži: veleprodaja 5%, maloprodaja 7% za osnovne namirnice","2022-3/2026","nezavisna evaluacija ne postoji"],["Crna Gora","Akcize i sedmični obračun goriva","od 3/2026","dizel +4 c umjesto +31 c"],["Crna Gora","Ograničenje marži uz Euro model","najava 1.1.2027","lista i procenti nijesu objavljeni"],["Crna Gora","Predlog zakona o izuzetnim mjerama kontrole cijena","12/2026","u skupštinskoj proceduri; metodologija u roku od 60 dana"],["Crna Gora","Velje brdo, stanovi po 1.000 € po kvadratu","najava 9/2024","prva faza oko 170 stanova; useljenje najavljeno do kraja 2027"],["Austrija","Neprofitno stanovanje","50 godina podataka","udio veći za 10%: tržišne kirije −30-40 centi po m² (WIFO)"],["EU - Zapadni Balkan","Data roming 18 → 14 → 9 €/GB","2023-2028","pregovori o romingu bez doplate u toku"]];
+const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+const mq=document.getElementById('mq'),mz=document.getElementById('mz');
+mz.innerHTML='<option value="">Sve zemlje</option>'+[...new Set(rows.map(r=>r[0]))].sort((a,b)=>a.localeCompare(b,'sr')).map(z=>`<option>${z}</option>`).join('');
+const drawT=()=>{const q=norm(mq.value.trim()),z=mz.value;const rr=rows.filter(r=>(!z||r[0]===z)&&(!q||norm(r.join(' ')).includes(q)));
+document.getElementById('tbl').innerHTML=rr.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${["Zemlja","Mjera","Period","Šta je izmjereno"][i]}">${c}</td>`).join('')}</tr>`).join('')||'<tr><td colspan="4" class="nema">Nema reda za ovu pretragu.</td></tr>';
+document.getElementById('mcnt').textContent=rr.length+' od '+rows.length};
+mq.addEventListener('input',drawT);mz.addEventListener('change',drawT);drawT();
+
+const src=[["Monstat: CPI oktobar 2026","https://monstat.org/uploads/files/cijene/CPI/2026/10/CPI_CG_Oktobar_2026.pdf"],["Monstat: nivoi cijena 2025","https://monstat.org/uploads/files/cijene/Komparativne/2025/Komparativni%20nivoi%20cijena%20u%202025.%20godini.pdf"],["Ater i Rigbi (2023), AEJ: Microeconomics","https://doi.org/10.1257/mic.20200337"],["MMF WP/23/131: profiti i inflacija u eurozoni","https://doi.org/10.5089/9798400245473.001"],["Banco de Portugal WP 2024/04: IVA zero","https://www.bportugal.pt/sites/default/files/documents/2024-04/WP202404.pdf"],["Luco (2019), AEJ: Microeconomics","https://doi.org/10.1257/mic.20170110"],["Nicolle, Grzybowski, Zulehner (2018), Economic Inquiry","https://doi.org/10.1111/ecin.12547"],["MMF o Mađarskoj (2023)","https://www.imf.org/-/media/files/publications/cr/2023/english/1hunea2023002.pdf"],["NBS o maržama (biznis.rs)","https://biznis.rs/vesti/ogranicenje-marzi-trgovinskih-lanaca-usporilo-inflaciju/"],["MMF o Euro modelu (Pobjeda)","https://www.pobjeda.me/clanak/mmf-upozorava-crnu-goru-euro-model-donosi-inflaciju-i-deficit-od-oko-9-odsto-javni-dug-nastavlja-da-raste"],["Udruženje banaka CG: pregled 2024","https://ubcg.info/wp-content/uploads/2025/09/Pregled-rada-UBCG-za-2024.-godinu.pdf"],["Telekomi 2024 (Montenegro Business)","https://montenegrobusiness.eu/telecom-operators-in-montenegro-achieved-over-e33-2-million-in-profit-in-2024/"],["Trgovački lanci 2025 (PV Informer)","https://www.pvinformer.me/ko-zaista-zaradjuje-na-skupoj-hrani-u-crnoj-gori-supermarketi-uvoznici-ili-proizvodjaci/"],["Porezna uprava RH: bojkot (HRT)","https://glashrvatske.hrt.hr/en/economy/retail-transactions-down-44-after-boycott-11979046"],["Vlada CG: gorivo, mart 2026","https://www.gov.me/en/article/government-caps-fuel-prices-diesel-to-increase-by-only-4-cents-instead-of-31"],["Srbija: uredba o maržama, tekst (Ministarstvo trgovine)","https://must.gov.rs/tekst/sr/16213/uredba-o-ogranicenju-trgovinskih-marzi.php"],["Vlada CG: marže 5% i 7% (2022)","https://wapi.gov.me/download/8cab6dc2-0763-4a03-a03e-97ead14ea9e7?version=1.0"],["Predlog zakona o kontroli cijena (Dan, 2.12.2026)","https://www.dan.co.me/vijesti/ekonomija/predlog-zakona-vlada-bi-mogla-da-ogranicava-cijene-i-marze-i-za-proizvode-i-za-usluge/"],["Monstat: stanovi u novogradnji, III kv. 2026 (Dan)","https://www.dan.co.me/vijesti/ekonomija/monstat-kvadrat-stana-u-novogradnji-2-604-eura-na-primorju-3-192-eura/"],["Velje brdo: prva faza i rokovi (Dan, 2.11.2026)","https://www.dan.co.me/vijesti/politika/radunovic-imena-prvih-stanara-veljeg-brda-do-aprila/"],["Stambena strategija i podstanari (Dan, 12.5.2026)","https://www.dan.co.me/vijesti/drustvo/veljeg-brda-nema-u-stambenoj-strategiji/"],["Udruženje podstanara o Veljem brdu (RTNK)","https://rtnk.me/ekonomija/udruzenje-podstanara-zahtijevamo-hitnu-obustavu-projekta-velje-brdo-novac-preusmjeriti-u-socijalnu-stanogradnju/"],["WIFO (2023): neprofitno stanovanje i kirije","https://www.wifo.ac.at/en/news/the-price-dampening-effect-of-non-profit-housing/"],["Eurostat: inflacija u eurozoni, novembar 2026 (prva procjena)","https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"],["Predlog budžeta za 2027: inflacija 7,6% (Dan, 3.12.2026)","https://www.dan.co.me/vijesti/ekonomija/ni-u-budzetu-ne-pise-koliko-drzavu-kosta-euro-model/"],["Evropska komisija, jesenja prognoza 2026 (RTPV)","https://tvpljevlja.me/2026/11/18/ek-ocekuje-rast-crne-gore-od-3-u-2027-uz-euro-model-mogao-bi-preci-6/"],["BiH: indeks potrošačkih cijena, oktobar 2026 (BHAS, 27.11.2026)","https://bhas.gov.ba/data/Publikacije/Saopstenja/2026/PRI_01_2026_10_1_BS.pdf"],["Kosovo*: godišnja inflacija 7,1% u oktobru 2026 (ASK, Kosovo online, 10.11.2026)","https://www.kosovo-online.com/vesti/ekonomija/agencija-za-statistiku-godisnja-inflacija-dostigla-71-odsto-10-11-2026"],["Srbija: inflacija u oktobru 2026 (RZS, Biznis.rs, 12.11.2026)","https://biznis.rs/vesti/medjugodisnja-inflacija-u-srbiji-u-oktobru-povecana-na-44-odsto-mesecna-08-odsto/"],["Hrvatska: HICP u oktobru 2026, prva procjena (HNB, Informator, 5.11.2026)","https://informator.hr/vijesti/inflacija-mjerena-hipc-om-ubrzala-zbog-cijena-hrane-i-u-manjoj-mjeri-energije"],["Eurozona: inflacija u oktobru 2026 (Eurostat, Biznis.rs, 18.11.2026)","https://biznis.rs/vesti/eu/godisnja-inflacija-u-evrozoni-i-eu-porasla-na-cetiri-odsto-u-oktobru/"],["Albanija: inflacija u oktobru 2026 (Trading Economics, 9.11.2026)","https://tradingeconomics.com/albania/inflation-cpi/news/599565"],["Sjeverna Makedonija: inflacija u oktobru 2026 (Trading Economics, 9.11.2026)","https://tradingeconomics.com/macedonia/inflation-cpi/news/599577"],["Slovenija: inflacija u oktobru 2026 (Trading Economics, 30.10.2026)","https://tradingeconomics.com/slovenia/inflation-cpi/news/596758"]];
+const sq=document.getElementById('sq');
+const drawS=()=>{const q=norm(sq.value.trim());const ss=src.filter(([t,u])=>!q||norm(t+' '+u).includes(q));document.getElementById('src').innerHTML=ss.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('')||'<li class="nema">Nema izvora za ovu pretragu.</li>';document.getElementById('scnt').textContent=ss.length+' od '+src.length};
+sq.addEventListener('input',drawS);drawS();
+const P=[
+{n:1,a:"Hrana",t:"Kratka kočnica na maržama",d:"Ograničenje marži na 30-50 proizvoda koji najviše teže u korpi, na 3-6 mjeseci, sa objavljenim spiskom, procentima i datumom izlaska.",w:"Srbija: hrana −4,5% za mjesec dana (NBS). Mađarska: efekat oko 1,4 p.p., ali privremen (MNB).",s:1,ev:2,sp:3,du:1,co:1},
+{n:2,a:"Hrana",t:"Svaka cijena javna, svaki dan",d:"Zakonska obaveza da veliki trgovci svakog dana objave sve cijene u mašinski čitljivom obliku.",w:"Izrael: cijene −4-5% prema kontrolnoj grupi (Ater i Rigbi). Hrvatska ima gotov pravni i tehnički šablon.",s:1,ev:3,sp:2,du:3,co:1},
+{n:3,a:"Hrana",t:"Javni uporednik cijena",d:"Otvoreni podaci iz predloga 2 kao besplatna aplikacija i kao izvor za medije, koji svake sedmice objavljuju najjeftiniju korpu.",w:"U Izraelu su redovna medijska poređenja nosila veliki dio efekta.",s:1,ev:2,sp:2,du:3,co:1},
+{n:4,a:"Hrana",t:"Sidrena cijena",d:"Pored današnje cijene stoji cijena od dana prije Euro modela. Svako vidi ko je podigao cijenu i za koliko.",w:"Hrvatska od 17.11.2026 (NN 101/2026). Efekat još nije izmjeren.",s:2,ev:1,sp:3,du:2,co:1},
+{n:5,a:"Hrana",t:"Praćenje proizvoda van spiska",d:"Inspekcija i Monstat sedmično prate cijene zamjenskih proizvoda u istim kategorijama, da kočnica ne prebaci rast na susjednu policu.",w:"Mađarska 2022: plafon je smanjio CPI 1,2 p.p., a skuplje zamjene vratile su isto toliko (guverner MNB, decembar 2022).",s:1,ev:2,sp:3,du:2,co:1},
+{n:6,a:"Država",t:"Agencija za konkurenciju sa zubima",d:"Pristup dnevnim cijenama iz predloga 2 i sektorske istrage maloprodaje, banaka i telekoma.",w:"Francuska: kad je slomljen prećutni dogovor operatera, cijene su pale (Bourreau, Sun i Verboven, AER 2021).",s:1,ev:3,sp:1,du:3,co:2},
+{n:7,a:"Banke",t:"Jedan cjenovnik naknada",d:"Sve naknade svih banaka na jednoj javnoj stranici, istim jezikom i za iste usluge, uz osnovni račun po niskoj cijeni.",w:"Naknade su 2024. donijele bankama 160,6 miliona € (UBCG). EU to rješava direktivom o platnim računima 2014/92/EU.",s:2,ev:2,sp:2,du:3,co:1},
+{n:8,a:"Telekom",t:"Roming bez doplate i više operatera",d:"Brži ulazak u EU roming i veleprodajni pristup mreži za virtuelne operatere.",w:"Komunikacije u CG koštaju 106% prosjeka EU. Ulazak novog operatera u Francuskoj: −11,4% za godinu (ARCEP).",s:1,ev:3,sp:1,du:3,co:1},
+{n:9,a:"Gorivo",t:"Pravilo za akcize umjesto improvizacije",d:"Unaprijed objavljeno pravilo: kad i za koliko se akcize spuštaju i vraćaju, uz sedmični obračun cijena.",w:"Mart 2026: dizel +4 centa umjesto +31 (Vlada). Ali gorivo je i dalje +37,5% godišnje (Monstat).",s:2,ev:2,sp:3,du:1,co:3},
+{n:10,a:"Država",t:"Nezavisna ocjena svake mjere",d:"Monstat ili CBCG objavljuje efekat svake mjere kontrole cijena: šta je palo, koliko i šta je poskupjelo umjesto toga.",w:"Za crnogorske mjere 2022-2026 nezavisna evaluacija ne postoji.",s:3,ev:3,sp:2,du:3,co:1},
+{n:11,a:"Država",t:"Objavljen trošak uz Euro model",d:"Trošak svake mjere i nezavisna fiskalna ocjena, da rast plata ne bude izgovor za rast cijena.",w:"Traže MMF i Evropska komisija. MMF: inflacija 2027 oko 9% sa modelom, 3,7% bez.",s:3,ev:2,sp:3,du:2,co:1},
+{n:12,a:"Osiguranje",t:"Uporediva cijena autoodgovornosti",d:"Javni pregled premija, šteta i troškova osiguravača po društvu, iz izvještaja Agencije za nadzor osiguranja.",w:"Podaci za 2025. još nijesu obrađeni. Predlog čeka brojke.",s:3,ev:1,sp:2,du:2,co:1},
+{n:13,a:"Uvoz",t:"Marža kroz cijeli lanac",d:"Metodologija koja maržu računa od prvog stavljanja robe u promet, poslije svih rabata, popusta i naknadnih knjižnih odobrenja, uz gornju granicu naknada koje trgovac naplaćuje dobavljaču.",w:"Srbija je to upisala u uredbu o maržama: 20% od prvog prometa, naknade dobavljaču do 10% (Sl. glasnik RS 76, 78 i 93/2025). Poseban efekat tih odredbi nije izmjeren.",s:2,ev:2,sp:3,du:2,co:1},
+{n:14,a:"Uvoz",t:"Uvozna cijena pod lupom",d:"Za proizvode pod kočnicom: prijava kupovine od povezanog lica i poređenje fakturne cijene uvoza sa carinskim podacima i cijenom istog proizvoda u regionu.",w:"Viša faktura iz inostranstva podiže i dozvoljenu maržu u eurima. Srbija je zato zamrzla fakturne cijene dobavljača na dan 1.8.2025, ali povezana lica nije posebno uredila.",s:3,ev:1,sp:2,du:3,co:1},
+{n:15,a:"Stanovanje",t:"Priuštiv stan u obimu koji pomjera tržište",d:"Velje brdo po 1.000 € po kvadratu kao početak, uz javnu rang-listu, pravilo da stan ostane priuštiv i objavljen trošak po stanu.",w:"Podgorica, novogradnja: 2.530 € po kvadratu (Monstat). Austrija: udio neprofitnih stanova veći za 10% znači tržišne kirije niže 30-40 centi po kvadratu (WIFO 2023). To mjerenje važi za najam; efekat prodaje po nižoj cijeni nije izmjeren.",s:2,ev:2,sp:1,du:3,co:3}
+];
+const NOPE=[["Široko zamrzavanje cijena","Mađarska 2022-2023: najveća inflacija hrane u EU, rast cijena van spiska (MNB, MMF)."],["Rez PDV-a uz deficit od 9%","Portugal je pokazao da rez stiže do kupaca, ali je skup, a MMF već upozorava na deficit."],["Bojkot kao jedini alat","Hrvatska 2025: promet −53% prvog petka, cijene bez vidljive promjene (HNB)."]];
+const ST=["","Dokazano u svijetu","Primijenjeno, efekat neizmjeren","Ideja za provjeru"];
+const seg=v=>`<span class="seg">${[1,2,3].map(i=>`<i class="${i<=v?'on':''}"></i>`).join('')}</span>`;
+document.getElementById('pgrid').innerHTML=P.map(p=>`<article class="pc" data-a="${p.a}"><div class="top"><span class="n">${p.n}</span><span class="tag t${p.s}">${ST[p.s]}</span></div><h3>${p.t}</h3><span class="area">${p.a}</span><p>${p.d}</p><div class="meters"><span>Snaga dokaza</span>${seg(p.ev)}<span>Brzina</span>${seg(p.sp)}<span>Trajnost</span>${seg(p.du)}<span>Trošak budžeta</span>${seg(p.co)}</div><p class="why">${p.w}</p></article>`).join('');
+document.getElementById('nope').innerHTML=NOPE.map(([t,p])=>`<div class="card warn"><h3>${t}</h3><p>${p}</p></div>`).join('');
+const areas=["Sve",...new Set(P.map(p=>p.a))];
+const ch=document.getElementById('chips');
+ch.innerHTML=areas.map((a,i)=>`<button class="chip" id="chip-${i}" aria-pressed="${i===0}">${a}</button>`).join('');
+let sel="Sve";
+const pq=document.getElementById('pq'),pst=document.getElementById('pst'),pcnt=document.getElementById('pcnt');
+pcnt.textContent=P.length+' od '+P.length;
+const applyF=()=>{const q=norm(pq.value.trim()),st=+pst.value;let k=0;document.querySelectorAll('.pc').forEach((c,i)=>{const p=P[i];const ok=(sel==="Sve"||p.a===sel)&&(!st||p.s===st)&&(!q||norm([p.n,p.t,p.d,p.w,p.a,ST[p.s]].join(' ')).includes(q));c.hidden=!ok;k+=ok});pcnt.textContent=k+' od '+P.length;document.getElementById('pnema').hidden=k>0;ch.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.textContent===sel));drawMap()};
+pq.addEventListener('input',applyF);pst.addEventListener('change',applyF);
+ch.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;sel=b.textContent;applyF()});
+const m=document.getElementById('pmap');
+const drawMap=()=>{const W=m.clientWidth,H=m.clientHeight,ml=W<520?30:44,mr=14,mt=14,mb=W<520?40:46,iw=W-ml-mr,ih=H-mt-mb,cw=iw/3,chh=ih/3;
+let g='';for(let i=1;i<3;i++){g+=`<line x1="${ml+i*cw}" x2="${ml+i*cw}" y1="${mt}" y2="${mt+ih}" stroke="var(--line)"/><line x1="${ml}" x2="${ml+iw}" y1="${mt+i*chh}" y2="${mt+i*chh}" stroke="var(--line)"/>`}
+g+=`<rect x="${ml+2*cw}" y="${mt}" width="${cw}" height="${chh}" fill="var(--bordo)" opacity=".08"/>`;
+g+=`<text x="${ml+iw/2}" y="${H-10}" text-anchor="middle">Brzina efekta: sporo → brzo</text><text transform="translate(${W<520?14:18},${mt+ih/2}) rotate(-90)" text-anchor="middle">Trajnost: kratko → trajno</text>`;
+const cells={};P.forEach(p=>{const k=p.sp+'-'+p.du;(cells[k]=cells[k]||[]).push(p)});
+const r=Math.max(13,Math.min(19,cw/7));
+Object.values(cells).forEach(list=>{const n=list.length,cols=Math.min(n,Math.max(1,Math.floor(cw/(2*r+8))));list.forEach((p,i)=>{const cx0=ml+(p.sp-1)*cw,cy0=mt+(3-p.du)*chh,row=Math.floor(i/cols),col=i%cols,rows=Math.ceil(n/cols),nc=Math.min(cols,n-row*cols);
+const x=cx0+cw/2+(col-(nc-1)/2)*(2*r+8),y=cy0+chh/2+(row-(rows-1)/2)*(2*r+8);const on=sel==="Sve"||p.a===sel;
+g+=`<g opacity="${on?1:.18}"><circle cx="${x}" cy="${y}" r="${r}" fill="${p.s===1?'var(--bordo)':'var(--bg)'}" stroke="${p.s===3?'var(--grey)':'var(--bordo)'}" stroke-width="2" ${p.s===3?'stroke-dasharray="4 3"':''}/><text x="${x}" y="${y+5}" text-anchor="middle" style="font-weight:700;stroke:none;fill:${p.s===1?'var(--bg)':'var(--bordo)'}">${p.n}</text></g>`})});
+m.innerHTML=g};
+const ro2=new ResizeObserver(drawMap);ro2.observe(m);
+const TL=[["Prije 1. januara",["Objavljen spisak proizvoda, procenti marži i datum izlaska (1)","Metodologija marže kroz cijeli lanac (13)","Zabilježena sidrena cijena (4)","Objavljen trošak Euro modela (11)"]],["Do 30. dana",["Sedmično praćenje zamjenskih proizvoda (5)","Uredba o dnevnoj objavi cijena (2)"]],["Do 90. dana",["Javni uporednik cijena i podaci za medije (3)","Jedan cjenovnik bankarskih naknada (7)","Pravilo za akcize na gorivo (9)","Provjera uvoznih cijena povezanih lica (14)","Konkurs i javna rang-lista za Velje brdo (15)"]],["Do 6. mjeseca",["Izlazak iz kočnice po planu (1)","Prva nezavisna ocjena mjera (10)","Sektorske istrage i ulazak operatera (6, 8)"]]];
+document.getElementById('tl').innerHTML=TL.map(([w,it])=>`<div><div class="when">${w}</div><ul>${it.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+}
+</script>
+</body>
+</html>

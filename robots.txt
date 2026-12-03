@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://radovansusic.github.io/standard-bez-poskupljenja/sitemap.xml

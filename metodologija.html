@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metodologija - Standard bez poskupljenja</title>
+<meta name="description" content="Kako su prikupljeni podaci, kako su ocijenjeni dokazi i koliko se svakoj brojci može vjerovati: okvir kvaliteta, hijerarhija izvora, skala dokaza, registar pouzdanosti.">
+<meta name="theme-color" content="#630D3D">
+<link rel="canonical" href="https://radovansusic.github.io/standard-bez-poskupljenja/metodologija.html">
+<meta property="og:title" content="Metodologija - Standard bez poskupljenja">
+<meta property="og:description" content="Okvir kvaliteta, hijerarhija izvora, skala dokaza i registar pouzdanosti.">
+<meta property="og:image" content="https://radovansusic.github.io/standard-bez-poskupljenja/og.png">
+<meta property="og:url" content="https://radovansusic.github.io/standard-bez-poskupljenja/metodologija.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caladea:wght@400;700&family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140c10);--paper:light-dark(#faf7f5,#1f1418);--ink:light-dark(#1a1416,#f3ecee);--mute:light-dark(#6b6064,#b4a8ac);--line:light-dark(#e6dfe1,#3a2c31);--bordo:light-dark(#630D3D,#e0789f);--grey:light-dark(#b9b4b7,#5d5155);--good:light-dark(#2f6b4f,#7fc9a3)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Carlito,Calibri,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--bordo)}
+.top{border-bottom:1px solid var(--line);padding:14px max(5vw,16px);display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:15px}
+.top a{text-decoration:none;font-weight:700}
+.wrap{max-width:920px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 40px}
+.eyebrow{font:700 14px/1.2 Carlito,Calibri,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--bordo);margin:0 0 14px}
+h1,h2{font-family:Caladea,Cambria,Georgia,serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,6vw,56px)}
+.meta{color:var(--mute);margin:14px 0 0;font-size:15px}
+.lead{font-size:clamp(18px,2.2vw,21px);line-height:1.5;margin:22px 0 0;max-width:62ch}
+h2{font-size:clamp(23px,3vw,30px);margin:46px 0 12px;padding-top:18px;border-top:2px solid var(--ink);display:flex;gap:14px;align-items:baseline}
+h2 .no{color:var(--bordo);font-variant-numeric:tabular-nums;min-width:1.4em}
+p{max-width:70ch;margin:0 0 12px}
+ul,ol{max-width:70ch;padding-left:22px;margin:0 0 14px}
+li{margin:0 0 6px}
+.scroll{overflow-x:auto;margin:14px 0 18px;border:1px solid var(--line);background:var(--paper)}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font:700 12.5px/1.3 Carlito,Calibri,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+td:first-child{font-weight:700}
+code{font:inherit;background:var(--paper);padding:1px 5px}
+.foot{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;color:var(--mute);font-size:15px}
+@media (max-width:600px){body{font-size:16px}table{font-size:14px}th,td{padding:8px 9px}}
+</style>
+</head>
+<body>
+<div class="top"><a href="./">&larr; Standard bez poskupljenja</a><a href="./#izvori">Izvori</a></div>
+<main class="wrap">
+<p class="eyebrow">Standard bez poskupljenja</p>
+<h1>Metodologija</h1>
+<p class="meta">Verzija 1.0 · zaključni datum podataka 3.12.2026 · izdavač Schule d.o.o. Podgorica</p>
+<p class="lead">Ovaj dokument opisuje kako su podaci prikupljeni, kako su ocijenjeni dokazi i koliko se svakoj brojci može vjerovati. Pisan je tako da nezavisan čitalac može da ponovi svaki korak i da ospori svaki zaključak.</p>
+<p>Sažetak na engleskom je na kraju (Summary in English).</p>
+<h2 id="o1"><span class="no">1</span>Predmet i pitanja</h2>
+<p>Analiza odgovara na tri pitanja:</p>
+<ol>
+<li>Koliko i gdje rastu cijene u Crnoj Gori u 2026. i šta se očekuje u 2027?</li>
+<li>Koje mjere protiv rasta cijena su druge države primijenile i sa kakvim izmjerenim efektom?</li>
+<li>Koje od tih mjera su primjenjive u ekonomiji koja koristi euro bez sopstvene monetarne politike i većinu hrane uvozi?</li>
+</ol>
+<p>Obuhvat: Crna Gora, sa poređenjem prema eurozoni i regionu. Referentni mjesec je oktobar 2026, posljednji za koji je objavljena zvanična statistika do zaključnog datuma.</p>
+<h2 id="o2"><span class="no">2</span>Okvir kvaliteta</h2>
+<p>Kvalitet se ocjenjuje po pet dimenzija izlaznog kvaliteta iz Kodeksa prakse evropske statistike (European Statistics Code of Practice, načela 11 do 15).</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Dimenzija</th>
+<th>Kako je ispunjena</th>
+<th>Poznata slabost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Relevantnost</td>
+<td>Pokazatelji su birani prema pitanjima iz odjeljka 1.</td>
+<td>Osiguranje nije obrađeno.</td>
+</tr>
+<tr>
+<td>Tačnost i pouzdanost</td>
+<td>Svaka brojka nosi izvor i ocjenu pouzdanosti (odjeljak 8). Prije objave brojke su ponovo pročitane u izvorima (odjeljak 9).</td>
+<td>Dio brojki dolazi iz prenesenih izjava, ne iz dokumenata.</td>
+</tr>
+<tr>
+<td>Pravovremenost</td>
+<td>Posljednji objavljeni mjesec. Raspored revizija je u odjeljku 11.</td>
+<td>Poređenje nivoa cijena prema EU je za 2025.</td>
+</tr>
+<tr>
+<td>Usklađenost i uporedivost</td>
+<td>Poređenja se rade na istom mjesecu, sa naznačenom mjerom (CPI ili HICP).</td>
+<td>Region miješa CPI i HICP (odjeljak 5).</td>
+</tr>
+<tr>
+<td>Dostupnost i jasnoća</td>
+<td>Podaci su u CSV-u za preuzimanje, licenca je navedena (odjeljak 10).</td>
+<td>Tabela mjera nema link izvora po redu.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="o3"><span class="no">3</span>Pokazatelji i definicije</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Pokazatelj</th>
+<th>Definicija</th>
+<th>Izvor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Godišnja inflacija</td>
+<td>(indeks u mjesecu t / indeks u istom mjesecu prethodne godine − 1) × 100</td>
+<td>Monstat, indeks potrošačkih cijena (CPI)</td>
+</tr>
+<tr>
+<td>Rast cijena od decembra</td>
+<td>(indeks u mjesecu t / indeks u decembru prethodne godine − 1) × 100</td>
+<td>Monstat</td>
+</tr>
+<tr>
+<td>Doprinos grupe</td>
+<td>Dio ukupne godišnje stope koji nosi jedna grupa, u procentnim poenima, kako ga objavljuje zavod</td>
+<td>Monstat</td>
+</tr>
+<tr>
+<td>Inflacija eurozone</td>
+<td>Godišnja stopa harmonizovanog indeksa potrošačkih cijena (HICP)</td>
+<td>Eurostat</td>
+</tr>
+<tr>
+<td>Inflacija u regionu</td>
+<td>Godišnja stopa zvaničnog indeksa svake ekonomije za isti mjesec</td>
+<td>zavodi za statistiku, centralne banke</td>
+</tr>
+<tr>
+<td>Nivo cijena prema EU</td>
+<td>Indeks nivoa cijena, prosjek EU = 100, iz evropskog programa poređenja</td>
+<td>Monstat, Eurostat</td>
+</tr>
+<tr>
+<td>Cijena kvadrata</td>
+<td>Prosječna cijena stana u novogradnji, po kvadratnom metru, kvartalno</td>
+<td>Monstat</td>
+</tr>
+<tr>
+<td>Projekcija inflacije</td>
+<td>Očekivana prosječna godišnja stopa za narednu godinu</td>
+<td>MMF, Ministarstvo finansija</td>
+</tr>
+</tbody>
+</table></div>
+<p>CPI i HICP mjere isto, ali se razlikuju u obuhvatu i ponderima. Zato se stope iz ta dva indeksa porede samo uz naznaku.</p>
+<h2 id="o4"><span class="no">4</span>Hijerarhija izvora</h2>
+<p>Izvor se bira odozgo. Niži red se koristi samo kad viši do zaključnog datuma ne postoji, i to se označava uz brojku.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Red</th>
+<th>Vrsta izvora</th>
+<th>Primjeri u ovoj analizi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Zvanična statistika i propisi</td>
+<td>Monstat, Eurostat, BHAS, RZS, službeni glasnici</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Centralne banke, međunarodne institucije, recenzirani radovi</td>
+<td>NBS, HNB, MNB, MMF, Evropska komisija, AEJ: Microeconomics, WIFO</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Izvještaji regulatora, udruženja i preduzeća</td>
+<td>CBCG, Udruženje banaka, finansijski izvještaji</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mediji koji prenose dokument ili izjavu, i agregatori</td>
+<td>Dan, MINA, Trading Economics</td>
+</tr>
+</tbody>
+</table></div>
+<p>Izvor koji ne navodi odakle mu brojka ne koristi se.</p>
+<h2 id="o5"><span class="no">5</span>Uporedivost</h2>
+<ul>
+<li>Region. Sve stope su za oktobar 2026. Za Hrvatsku i eurozonu korišćen je HICP, za ostale nacionalni CPI. Brojka za Hrvatsku je prva procjena. Poredak Crne Gore (treća, iza Kosova* i Bosne i Hercegovine) ne zavisi od te razlike: razmak do prve sljedeće ekonomije je 1,5 procentnih poena.</li>
+<li>Vrijeme. Zbog promjene klasifikacije, serije po grupama za 2025. i 2026. nisu potpuno uporedive. Ukupna stopa jeste.</li>
+<li>Nivo cijena. Posljednje poređenje je za 2025. i ne odražava kretanja iz 2026.</li>
+</ul>
+<p>* Ovaj naziv ne prejudicira stavove o statusu i u skladu je sa Rezolucijom Savjeta bezbjednosti UN 1244/1999 i Mišljenjem Međunarodnog suda pravde o proglašenju nezavisnosti Kosova.</p>
+<h2 id="o6"><span class="no">6</span>Ocjena dokaza o mjerama</h2>
+<p>Svaka mjera iz drugih država razvrstana je prema tome kako je njen efekat utvrđen. Skala je sažeta verzija Merilendske skale naučnih metoda (Maryland Scientific Methods Scale), koju za ocjenu javnih politika koristi britanski What Works Centre for Local Economic Growth.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Snaga dokaza</th>
+<th>Kriterijum</th>
+<th>Odnos prema Merilendskoj skali</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>Efekat procijenjen u recenziranoj studiji sa kontrolnom grupom, ili mjera počiva na ustaljenom međunarodnom standardu</td>
+<td>nivoi 3 do 5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Zvanično mjerenje prije i poslije bez kontrolne grupe, posredan dokaz iz uporedivog sistema ili preporuka međunarodne institucije</td>
+<td>nivoi 1 i 2</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Mjera je primijenjena ili predložena, a efekat nije izmjeren</td>
+<td>ispod skale</td>
+</tr>
+</tbody>
+</table></div>
+<p>Iz toga slijedi status predloga na sajtu:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Uslov</th>
+<th>Broj predloga</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dokazano u svijetu</td>
+<td>Postoji bar jedno mjerenje efekta u drugoj državi</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Primijenjeno, efekat neizmjeren</td>
+<td>Mjera postoji u praksi, bez objavljene procjene efekta</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Ideja za provjeru</td>
+<td>Mjera nije primijenjena u uporedivom obliku</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mjere koje su izmjereno zakazale navedene su posebno, pod "Šta ne predlažemo". Negativan nalaz ima istu težinu kao pozitivan.</p>
+<h2 id="o7"><span class="no">7</span>Ocjena predloga</h2>
+<p>Svaki predlog nosi četiri ordinalne ocjene od 1 do 3.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Kriterijum</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Snaga dokaza</td>
+<td>bez mjerenja</td>
+<td>mjerenje bez kontrolne grupe ili posredan dokaz</td>
+<td>studija sa kontrolnom grupom ili međunarodni standard</td>
+</tr>
+<tr>
+<td>Brzina efekta</td>
+<td>godinu dana ili duže</td>
+<td>nekoliko mjeseci</td>
+<td>nekoliko sedmica</td>
+</tr>
+<tr>
+<td>Trajnost</td>
+<td>efekat prestaje sa mjerom</td>
+<td>efekat traje dok se mjera održava</td>
+<td>trajna promjena tržišta</td>
+</tr>
+<tr>
+<td>Trošak budžeta</td>
+<td>administrativni trošak</td>
+<td>umjeren izdatak</td>
+<td>znatan izdatak ili odricanje od prihoda</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ocjene dodjeljuje autor. To su stručne procjene, ne mjerenja. Obrazloženje stoji uz svaki predlog i u koloni "dokaz" u tabeli <a href="data/predlozi.csv">predlozi.csv</a>, tako da se svaka ocjena može osporiti.</p>
+<h2 id="o8"><span class="no">8</span>Registar pouzdanosti</h2>
+<p>Neizvjesnost se iskazuje riječima sa unaprijed zadatim značenjem, po ugledu na praksu kalibrisanog jezika koju koristi Međuvladin panel za klimatske promjene (IPCC).</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Ocjena</th>
+<th>Značenje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Visoka</td>
+<td>Brojka je pročitana u izvoru prvog ili drugog reda.</td>
+</tr>
+<tr>
+<td>Srednja</td>
+<td>Brojka je iz izvora trećeg ili četvrtog reda, ili je izvedena računom iz zvaničnih podataka.</td>
+</tr>
+<tr>
+<td>Niska</td>
+<td>Tvrdnja je mehanizam ili prenos nalaza iz drugog sistema. Za Crnu Goru nema mjerenja.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Registar je poredan od najniže pouzdanosti.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Tvrdnja</th>
+<th>Pouzdanost</th>
+<th>Zašto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Uvozna faktura, rabat i knjižno odobrenje pomjeraju cijenu prije police</td>
+<td>Niska</td>
+<td>Mehanizam je opisan, ali za Crnu Goru nema objavljenog mjerenja. Efekat srpske uredbe, koja je navedena kao šablon, nije izmjeren.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Veći udio neprofitnih stanova snižava cijene stanovanja</td>
+<td>Niska</td>
+<td>Nalaz WIFO (2023) važi za najam u Austriji. Prenos na prodaju stanova u Podgorici je pretpostavka.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Velje brdo: 1.000 € po kvadratu, oko 170 stanova u prvoj fazi, rokovi</td>
+<td>Srednja</td>
+<td>Najave prenesene u medijima. Rok je već pomjeran. Nema objavljenog ugovora ni cjenovnika.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Predlog zakona o kontroli cijena: 60 dana za metodologiju, kazne 5.000 do 20.000 €</td>
+<td>Srednja</td>
+<td>Preuzeto iz vijesti od 2.12.2026. Tekst predloga nije korišćen u originalu.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Inflacija 2027: oko 9% uz Euro model, 3,7% bez njega, 7,6% u predlogu budžeta</td>
+<td>Srednja</td>
+<td>Procjena MMF-a je preliminarna projekcija misije. Budžetska pretpostavka je preuzeta iz medija. Procjena bez Euro modela nije ponovo potvrđena prije objave.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Region: Kosovo*, Srbija, Hrvatska, Albanija, Sjeverna Makedonija, Slovenija</td>
+<td>Srednja</td>
+<td>Zvanične stope preuzete preko medija ili agregatora, ne iz samih saopštenja zavoda. Za Hrvatsku prva procjena.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Preko 18.000 podstanarskih domaćinstava</td>
+<td>Srednja</td>
+<td>Medij se poziva na stambenu strategiju i popis.</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Prihod banaka</td>
+<td>Srednja</td>
+<td>Izveden računom iz udjela kamata (59,72%), nije preuzet kao gotova brojka. Nije ponovo čitano prije objave.</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Efekti mjera: Srbija, Mađarska, Hrvatska</td>
+<td>Srednja do visoka</td>
+<td>Zvanična mjerenja centralnih banaka i poreske uprave, bez kontrolne grupe. Mađarska nije ponovo čitana prije objave.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Efekat javne objave cijena u Izraelu</td>
+<td>Visoka</td>
+<td>Recenzirana studija sa kontrolnom grupom (Ater i Rigbi, 2023). Rad nije ponovo čitan prije objave.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Nivo cijena prema EU</td>
+<td>Visoka</td>
+<td>Zvanična objava. Odnosi se na 2025.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Inflacija u Crnoj Gori, eurozoni i Bosni i Hercegovini; cijena kvadrata</td>
+<td>Visoka</td>
+<td>Pročitano u saopštenjima Monstata, Eurostata i BHAS.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="o9"><span class="no">9</span>Provjera i kontrola kvaliteta</h2>
+<ol>
+<li>Provjera pri unosu. Brojka ulazi tek kad se nađe u navedenom izvoru.</li>
+<li>Jedan izvor istine. Sajt je jedini izvor brojki. CSV tabele se izvode iz njega, pa se sajt i tabele ne mogu razići.</li>
+<li>Provjera prije objave. Brojke koje nose priču ponovo su pročitane u navedenim izvorima. Jedna brojka je pri tome uklonjena, jer je stranica izvora ne navodi. Brojke koje nisu ponovo čitane označene su u registru pouzdanosti.</li>
+<li>Provjera prikaza. Sajt je prije objave provjeren na telefonu i laptopu, u svijetloj i tamnoj temi.</li>
+</ol>
+<h2 id="o10"><span class="no">10</span>Otvorenost</h2>
+<p>Projekat prati načela FAIR (Findable, Accessible, Interoperable, Reusable).</p>
+<ul>
+<li>Sajt i tabele su javni i mogu se preuzeti.</li>
+<li>Podaci su u CSV-u (UTF-8), sa opisnim nazivima kolona.</li>
+<li>Uz svaku brojku stoji izvor, a svi linkovi su na jednom mjestu na sajtu.</li>
+<li>Podaci i tekst su pod licencom CC BY 4.0.</li>
+</ul>
+<h2 id="o11"><span class="no">11</span>Revizije i ispravke</h2>
+<ul>
+<li>Redovna revizija: poslije svake mjesečne objave indeksa potrošačkih cijena. Novembarski podatak nije bio objavljen do zaključnog datuma.</li>
+<li>Vanredna revizija: kad se objavi tekst zakona, konačan budžet ili nova projekcija.</li>
+<li>Ispravke: greška se ispravlja javno, sa datumom i opisom u odjeljku Izmjene na ovoj strani. Prijava ide kroz <a href="https://github.com/radovansusic/standard-bez-poskupljenja/issues">issue na GitHubu</a>, uz izvor.</li>
+</ul>
+<h2 id="o12"><span class="no">12</span>Ograničenja</h2>
+<ul>
+<li>Efekti mjera kontrole cijena u regionu uglavnom nisu nezavisno ocijenjeni.</li>
+<li>Mjerenje u jednoj državi ne garantuje isti efekat u drugoj. Zato predlozi nose status, a ne obećanje.</li>
+<li>Analiza ne procjenjuje fiskalni trošak predloga u eurima. Daje samo ordinalnu ocjenu.</li>
+<li>Osiguranje nije obrađeno.</li>
+<li>Analiza ne sadrži sopstvenu ekonometrijsku procjenu. Oslanja se na objavljena mjerenja.</li>
+</ul>
+<h2 id="o13"><span class="no">13</span>Objava interesa i alati</h2>
+<p>Izdavač je Schule d.o.o. Podgorica. Ako je neki dio rađen po narudžbi, to će biti naznačeno uz taj dio.</p>
+<p>U istraživanju, izradi i provjeri korišćeni su AI alati. AI alat nije izvor: brojka ulazi tek kad se nađe u navedenom dokumentu. Za sadržaj odgovara izdavač.</p>
+<h2 id="o14"><span class="no">14</span>Kako navesti</h2>
+<p>Schule (2026). Standard bez poskupljenja: cijene i inflacija u Crnoj Gori 2026/2027. Verzija 1.0. https://radovansusic.github.io/standard-bez-poskupljenja/</p>
+<h2>Izmjene</h2>
+<ul>
+<li>1.0 · 3.12.2026: prva javna verzija.</li>
+</ul>
+<h2>Summary in English</h2>
+<p>Scope. Consumer prices and inflation in Montenegro in 2026 and 2027, a review of anti-inflation measures used elsewhere, and fifteen proposals for a euroised, import-dependent economy. Data cut-off: 3 December 2026. Reference month: October 2026.</p>
+<p>Quality framework. Output quality is assessed against the five dimensions of the European Statistics Code of Practice: relevance, accuracy and reliability, timeliness, coherence and comparability, accessibility and clarity.</p>
+<p>Sources. A four-tier hierarchy: official statistics and legislation; central banks, international institutions and peer-reviewed research; regulators and company reports; media and aggregators. A lower tier is used only when no higher tier exists at cut-off, and is flagged.</p>
+<p>Evidence grading. Each measure is graded on a three-level scale condensed from the Maryland Scientific Methods Scale: controlled study, before-and-after official measurement, or no measurement. Measures that demonstrably failed are reported with the same weight as those that worked.</p>
+<p>Uncertainty. Every group of figures carries a confidence rating (high, medium, low) with a stated reason, listed from lowest to highest.</p>
+<p>Verification. Figures are checked against the cited document at entry. Headline figures were re-read against sources before release; figures not re-read are flagged in the confidence register.</p>
+<p>Openness. Open data (CC BY 4.0) as downloadable tables, a source for every figure, and corrections recorded publicly on this page.</p>
+<p class="foot">Izradio <a href="https://schule.co.me/">Schule</a>, Podgorica · <a href="https://menhuadria.com/">MENHU</a> · <a href="https://github.com/radovansusic/standard-bez-poskupljenja">GitHub</a> · radovan.susic@gmail.com</p>
+</main>
+</body>
+</html>
